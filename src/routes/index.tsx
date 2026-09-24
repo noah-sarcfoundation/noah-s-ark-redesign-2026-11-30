@@ -1,10 +1,11 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 
 import expressionImage from "@/assets/expression-art.jpg";
 import foundersImage from "@/assets/founders.jpg";
 import girlsLeagueImage from "@/assets/girls-league.jpg";
 import heroImage from "@/assets/noahs-arc-hero.jpg";
 import ladiesImage from "@/assets/ladies-arc.jpg";
+import { NewsletterPopup } from "@/components/site-shell";
 
 const siteUrl = "https://noahsarcfoundation.org";
 
@@ -76,12 +77,14 @@ function Index() {
           <nav className="hidden items-center gap-8 text-sm font-semibold md:flex" aria-label="Main navigation">
             <a href="#programs" className="transition-colors hover:text-urgent">Programs</a>
             <a href="#impact" className="transition-colors hover:text-urgent">Impact</a>
-            <a href="#founders" className="transition-colors hover:text-urgent">Founders</a>
-            <a href="#contact" className="transition-colors hover:text-urgent">Contact</a>
+            <Link to="/team" className="transition-colors hover:text-urgent">Team</Link>
+            <Link to="/blog" className="transition-colors hover:text-urgent">Blog</Link>
+            <Link to="/news" className="transition-colors hover:text-urgent">News</Link>
+            <Link to="/contact" className="transition-colors hover:text-urgent">Contact</Link>
           </nav>
-          <a href={`${siteUrl}/donate`} className="bg-urgent px-5 py-2.5 font-display text-xs text-paper transition-colors hover:bg-ink md:text-sm">
+          <Link to="/donate" className="bg-urgent px-5 py-2.5 font-display text-xs text-paper transition-colors hover:bg-ink md:text-sm">
             DONATE
-          </a>
+          </Link>
         </div>
       </header>
 
@@ -103,7 +106,7 @@ function Index() {
                 Art &amp; Sports<br /><span className="text-urgent">Build</span> the Block.
               </h1>
               <div className="rise mt-7 flex flex-wrap items-center gap-3 [animation-delay:300ms]">
-                <a href={`${siteUrl}/donate`} className="bg-urgent px-7 py-3.5 font-display text-sm text-paper transition-colors hover:bg-ink md:text-base">Donate Now</a>
+                <Link to="/donate" className="bg-urgent px-7 py-3.5 font-display text-sm text-paper transition-colors hover:bg-ink md:text-base">Donate Now</Link>
                 <a href="#programs" className="border-2 border-ink px-7 py-3 font-display text-sm transition-colors hover:bg-ink hover:text-paper md:text-base">Explore Programs</a>
               </div>
             </div>
@@ -183,8 +186,8 @@ function Index() {
             <h2 className="text-balance font-display text-[clamp(2.7rem,7vw,6rem)] leading-[0.95]">Be an Agent of<br />Positive Change.</h2>
             <p className="mx-auto mt-6 max-w-[52ch] text-lg leading-relaxed text-paper/80">Help create more opportunities for young people and families to heal, connect, and thrive through art and sports.</p>
             <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
-              <a href={`${siteUrl}/donate`} className="bg-paper px-9 py-4 font-display text-base text-urgent transition-colors hover:bg-ink hover:text-paper md:text-lg">Donate Today</a>
-              <a href={`${siteUrl}/contact-us`} className="border-2 border-paper px-9 py-3.5 font-display text-base transition-colors hover:bg-paper hover:text-urgent md:text-lg">Get Involved</a>
+              <Link to="/donate" className="bg-paper px-9 py-4 font-display text-base text-urgent transition-colors hover:bg-ink hover:text-paper md:text-lg">Donate Today</Link>
+              <Link to="/contact" className="border-2 border-paper px-9 py-3.5 font-display text-base transition-colors hover:bg-paper hover:text-urgent md:text-lg">Get Involved</Link>
             </div>
           </div>
         </section>
@@ -196,9 +199,10 @@ function Index() {
             <div><p className="font-display text-2xl">NOAH’S ARC<span className="text-urgent">.</span></p><p className="mt-2 max-w-[40ch] text-sm text-paper/60">Chicago, Illinois · Creating positive change through art and sports.</p></div>
             <div className="flex flex-wrap gap-x-8 gap-y-3 text-sm text-paper/70">
               <a href={`${siteUrl}/our-programs`} className="transition-colors hover:text-gold">Programs</a>
-              <a href={`${siteUrl}/donate`} className="transition-colors hover:text-gold">Donate</a>
-              <a href={`${siteUrl}/news`} className="transition-colors hover:text-gold">News</a>
-              <a href={`${siteUrl}/contact-us`} className="transition-colors hover:text-gold">Contact</a>
+              <Link to="/blog" className="transition-colors hover:text-gold">Blog</Link>
+              <Link to="/donate" className="transition-colors hover:text-gold">Donate</Link>
+              <Link to="/news" className="transition-colors hover:text-gold">News</Link>
+              <Link to="/contact" className="transition-colors hover:text-gold">Contact</Link>
             </div>
           </div>
           <div className="mt-10 flex flex-col justify-between gap-2 border-t border-paper/15 pt-6 text-xs text-paper/40 md:flex-row">
@@ -207,6 +211,7 @@ function Index() {
           </div>
         </div>
       </footer>
+      <NewsletterPopup />
     </div>
   );
 }
