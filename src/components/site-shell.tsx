@@ -4,12 +4,6 @@ import { useEffect, useState, type ReactNode } from "react";
 
 import { Button } from "@/components/ui/button";
 import {
-  DropdownMenu,
-  DropdownMenuContent,
-  DropdownMenuItem,
-  DropdownMenuTrigger,
-} from "@/components/ui/dropdown-menu";
-import {
   Dialog,
   DialogClose,
   DialogContent,
@@ -28,8 +22,8 @@ export function SiteHeader() {
           NOAH’S ARC<span className="text-urgent">.</span>
         </Link>
         <nav className="hidden items-center gap-6 text-sm font-semibold lg:flex" aria-label="Main navigation">
-          <DropdownMenu><DropdownMenuTrigger asChild><Button variant="ghost" className="h-9 rounded-none px-2 font-semibold">About <ChevronDown /></Button></DropdownMenuTrigger><DropdownMenuContent align="start" className="w-52 rounded-none border-ink/15 bg-paper p-2"><DropdownMenuItem asChild className="rounded-none"><Link to="/mission">Our Mission</Link></DropdownMenuItem><DropdownMenuItem asChild className="rounded-none"><Link to="/founders">Our Founders</Link></DropdownMenuItem><DropdownMenuItem asChild className="rounded-none"><Link to="/team">Board Members</Link></DropdownMenuItem></DropdownMenuContent></DropdownMenu>
-          <DropdownMenu><DropdownMenuTrigger asChild><Button variant="ghost" className="h-9 rounded-none px-2 font-semibold">Programs <ChevronDown /></Button></DropdownMenuTrigger><DropdownMenuContent align="start" className="w-64 rounded-none border-ink/15 bg-paper p-2"><DropdownMenuItem asChild className="rounded-none"><Link to="/programs">All Programs</Link></DropdownMenuItem><DropdownMenuItem asChild className="rounded-none"><Link to="/programs/expression">Expression from the Inside™</Link></DropdownMenuItem><DropdownMenuItem asChild className="rounded-none"><Link to="/programs/girls-league">NAF Girls League</Link></DropdownMenuItem><DropdownMenuItem asChild className="rounded-none"><Link to="/programs/ladies-of-the-arc">Ladies of the Arc</Link></DropdownMenuItem><DropdownMenuItem asChild className="rounded-none"><Link to="/rock-your-drop">Rock Your Drop</Link></DropdownMenuItem></DropdownMenuContent></DropdownMenu>
+          <details className="group relative"><summary className="flex cursor-pointer list-none items-center gap-1 px-2 py-2 [&::-webkit-details-marker]:hidden">About <ChevronDown className="size-4 transition-transform group-open:rotate-180" /></summary><div className="absolute left-0 top-full z-50 grid w-52 border border-ink/15 bg-paper p-2 shadow-lg"><Link to="/mission" className="px-3 py-2 hover:bg-ink/5">Our Mission</Link><Link to="/founders" className="px-3 py-2 hover:bg-ink/5">Our Founders</Link><Link to="/team" className="px-3 py-2 hover:bg-ink/5">Board Members</Link></div></details>
+          <details className="group relative"><summary className="flex cursor-pointer list-none items-center gap-1 px-2 py-2 [&::-webkit-details-marker]:hidden">Programs <ChevronDown className="size-4 transition-transform group-open:rotate-180" /></summary><div className="absolute left-0 top-full z-50 grid w-64 border border-ink/15 bg-paper p-2 shadow-lg"><Link to="/programs" className="px-3 py-2 hover:bg-ink/5">All Programs</Link><Link to="/programs/expression" className="px-3 py-2 hover:bg-ink/5">Expression from the Inside™</Link><Link to="/programs/girls-league" className="px-3 py-2 hover:bg-ink/5">NAF Girls League</Link><Link to="/programs/ladies-of-the-arc" className="px-3 py-2 hover:bg-ink/5">Ladies of the Arc</Link><Link to="/rock-your-drop" className="px-3 py-2 hover:bg-ink/5">Rock Your Drop</Link></div></details>
           <Link to="/blog" activeProps={{ className: "text-urgent" }} className="transition-colors hover:text-urgent">Stories</Link>
           <Link to="/news" activeProps={{ className: "text-urgent" }} className="transition-colors hover:text-urgent">News</Link>
           <Link to="/contact" activeProps={{ className: "text-urgent" }} className="transition-colors hover:text-urgent">Contact</Link>
