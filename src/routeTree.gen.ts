@@ -13,9 +13,16 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as BlogRouteImport } from './routes/blog'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as DonateRouteImport } from './routes/donate'
+import { Route as FoundersRouteImport } from './routes/founders'
+import { Route as MissionRouteImport } from './routes/mission'
 import { Route as NewsRouteImport } from './routes/news'
+import { Route as ProgramsRouteImport } from './routes/programs'
 import { Route as RockYourDropRouteImport } from './routes/rock-your-drop'
 import { Route as TeamRouteImport } from './routes/team'
+import { Route as ProgramsIndexRouteImport } from './routes/programs.index'
+import { Route as ProgramsExpressionRouteImport } from './routes/programs.expression'
+import { Route as ProgramsGirlsLeagueRouteImport } from './routes/programs.girls-league'
+import { Route as ProgramsLadiesOfTheArcRouteImport } from './routes/programs.ladies-of-the-arc'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -37,9 +44,24 @@ const DonateRoute = DonateRouteImport.update({
   path: '/donate',
   getParentRoute: () => rootRouteImport,
 } as any)
+const FoundersRoute = FoundersRouteImport.update({
+  id: '/founders',
+  path: '/founders',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MissionRoute = MissionRouteImport.update({
+  id: '/mission',
+  path: '/mission',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const NewsRoute = NewsRouteImport.update({
   id: '/news',
   path: '/news',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProgramsRoute = ProgramsRouteImport.update({
+  id: '/programs',
+  path: '/programs',
   getParentRoute: () => rootRouteImport,
 } as any)
 const RockYourDropRoute = RockYourDropRouteImport.update({
@@ -52,24 +74,57 @@ const TeamRoute = TeamRouteImport.update({
   path: '/team',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ProgramsIndexRoute = ProgramsIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => ProgramsRoute,
+} as any)
+const ProgramsExpressionRoute = ProgramsExpressionRouteImport.update({
+  id: '/expression',
+  path: '/expression',
+  getParentRoute: () => ProgramsRoute,
+} as any)
+const ProgramsGirlsLeagueRoute = ProgramsGirlsLeagueRouteImport.update({
+  id: '/girls-league',
+  path: '/girls-league',
+  getParentRoute: () => ProgramsRoute,
+} as any)
+const ProgramsLadiesOfTheArcRoute = ProgramsLadiesOfTheArcRouteImport.update({
+  id: '/ladies-of-the-arc',
+  path: '/ladies-of-the-arc',
+  getParentRoute: () => ProgramsRoute,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/blog': typeof BlogRoute
   '/contact': typeof ContactRoute
   '/donate': typeof DonateRoute
+  '/founders': typeof FoundersRoute
+  '/mission': typeof MissionRoute
   '/news': typeof NewsRoute
+  '/programs': typeof ProgramsRouteWithChildren
   '/rock-your-drop': typeof RockYourDropRoute
   '/team': typeof TeamRoute
+  '/programs/expression': typeof ProgramsExpressionRoute
+  '/programs/girls-league': typeof ProgramsGirlsLeagueRoute
+  '/programs/ladies-of-the-arc': typeof ProgramsLadiesOfTheArcRoute
+  '/programs/': typeof ProgramsIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/blog': typeof BlogRoute
   '/contact': typeof ContactRoute
   '/donate': typeof DonateRoute
+  '/founders': typeof FoundersRoute
+  '/mission': typeof MissionRoute
   '/news': typeof NewsRoute
   '/rock-your-drop': typeof RockYourDropRoute
   '/team': typeof TeamRoute
+  '/programs/expression': typeof ProgramsExpressionRoute
+  '/programs/girls-league': typeof ProgramsGirlsLeagueRoute
+  '/programs/ladies-of-the-arc': typeof ProgramsLadiesOfTheArcRoute
+  '/programs': typeof ProgramsIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -77,9 +132,16 @@ export interface FileRoutesById {
   '/blog': typeof BlogRoute
   '/contact': typeof ContactRoute
   '/donate': typeof DonateRoute
+  '/founders': typeof FoundersRoute
+  '/mission': typeof MissionRoute
   '/news': typeof NewsRoute
+  '/programs': typeof ProgramsRouteWithChildren
   '/rock-your-drop': typeof RockYourDropRoute
   '/team': typeof TeamRoute
+  '/programs/expression': typeof ProgramsExpressionRoute
+  '/programs/girls-league': typeof ProgramsGirlsLeagueRoute
+  '/programs/ladies-of-the-arc': typeof ProgramsLadiesOfTheArcRoute
+  '/programs/': typeof ProgramsIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -88,27 +150,47 @@ export interface FileRouteTypes {
     | '/blog'
     | '/contact'
     | '/donate'
+    | '/founders'
+    | '/mission'
     | '/news'
+    | '/programs'
     | '/rock-your-drop'
     | '/team'
+    | '/programs/expression'
+    | '/programs/girls-league'
+    | '/programs/ladies-of-the-arc'
+    | '/programs/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/blog'
     | '/contact'
     | '/donate'
+    | '/founders'
+    | '/mission'
     | '/news'
     | '/rock-your-drop'
     | '/team'
+    | '/programs/expression'
+    | '/programs/girls-league'
+    | '/programs/ladies-of-the-arc'
+    | '/programs'
   id:
     | '__root__'
     | '/'
     | '/blog'
     | '/contact'
     | '/donate'
+    | '/founders'
+    | '/mission'
     | '/news'
+    | '/programs'
     | '/rock-your-drop'
     | '/team'
+    | '/programs/expression'
+    | '/programs/girls-league'
+    | '/programs/ladies-of-the-arc'
+    | '/programs/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -116,7 +198,10 @@ export interface RootRouteChildren {
   BlogRoute: typeof BlogRoute
   ContactRoute: typeof ContactRoute
   DonateRoute: typeof DonateRoute
+  FoundersRoute: typeof FoundersRoute
+  MissionRoute: typeof MissionRoute
   NewsRoute: typeof NewsRoute
+  ProgramsRoute: typeof ProgramsRouteWithChildren
   RockYourDropRoute: typeof RockYourDropRoute
   TeamRoute: typeof TeamRoute
 }
@@ -151,11 +236,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DonateRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/founders': {
+      id: '/founders'
+      path: '/founders'
+      fullPath: '/founders'
+      preLoaderRoute: typeof FoundersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/mission': {
+      id: '/mission'
+      path: '/mission'
+      fullPath: '/mission'
+      preLoaderRoute: typeof MissionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/news': {
       id: '/news'
       path: '/news'
       fullPath: '/news'
       preLoaderRoute: typeof NewsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/programs': {
+      id: '/programs'
+      path: '/programs'
+      fullPath: '/programs'
+      preLoaderRoute: typeof ProgramsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/rock-your-drop': {
@@ -172,15 +278,64 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TeamRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/programs/': {
+      id: '/programs/'
+      path: '/'
+      fullPath: '/programs/'
+      preLoaderRoute: typeof ProgramsIndexRouteImport
+      parentRoute: typeof ProgramsRoute
+    }
+    '/programs/expression': {
+      id: '/programs/expression'
+      path: '/expression'
+      fullPath: '/programs/expression'
+      preLoaderRoute: typeof ProgramsExpressionRouteImport
+      parentRoute: typeof ProgramsRoute
+    }
+    '/programs/girls-league': {
+      id: '/programs/girls-league'
+      path: '/girls-league'
+      fullPath: '/programs/girls-league'
+      preLoaderRoute: typeof ProgramsGirlsLeagueRouteImport
+      parentRoute: typeof ProgramsRoute
+    }
+    '/programs/ladies-of-the-arc': {
+      id: '/programs/ladies-of-the-arc'
+      path: '/ladies-of-the-arc'
+      fullPath: '/programs/ladies-of-the-arc'
+      preLoaderRoute: typeof ProgramsLadiesOfTheArcRouteImport
+      parentRoute: typeof ProgramsRoute
+    }
   }
 }
+
+interface ProgramsRouteChildren {
+  ProgramsExpressionRoute: typeof ProgramsExpressionRoute
+  ProgramsGirlsLeagueRoute: typeof ProgramsGirlsLeagueRoute
+  ProgramsLadiesOfTheArcRoute: typeof ProgramsLadiesOfTheArcRoute
+  ProgramsIndexRoute: typeof ProgramsIndexRoute
+}
+
+const ProgramsRouteChildren: ProgramsRouteChildren = {
+  ProgramsExpressionRoute: ProgramsExpressionRoute,
+  ProgramsGirlsLeagueRoute: ProgramsGirlsLeagueRoute,
+  ProgramsLadiesOfTheArcRoute: ProgramsLadiesOfTheArcRoute,
+  ProgramsIndexRoute: ProgramsIndexRoute,
+}
+
+const ProgramsRouteWithChildren = ProgramsRoute._addFileChildren(
+  ProgramsRouteChildren,
+)
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   BlogRoute: BlogRoute,
   ContactRoute: ContactRoute,
   DonateRoute: DonateRoute,
+  FoundersRoute: FoundersRoute,
+  MissionRoute: MissionRoute,
   NewsRoute: NewsRoute,
+  ProgramsRoute: ProgramsRouteWithChildren,
   RockYourDropRoute: RockYourDropRoute,
   TeamRoute: TeamRoute,
 }

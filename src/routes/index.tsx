@@ -5,7 +5,7 @@ import foundersImage from "@/assets/founders.jpg";
 import girlsLeagueImage from "@/assets/girls-league.jpg";
 import heroImage from "@/assets/noahs-arc-hero.jpg";
 import ladiesImage from "@/assets/ladies-arc.jpg";
-import { NewsletterPopup } from "@/components/site-shell";
+import { NewsletterPopup, SiteFooter, SiteHeader } from "@/components/site-shell";
 
 const siteUrl = "https://noahsarcfoundation.org";
 
@@ -62,6 +62,7 @@ export const Route = createFileRoute("/")({
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
+    links: [{ rel: "canonical", href: "/" }],
   }),
   component: Index,
 });
@@ -69,24 +70,7 @@ export const Route = createFileRoute("/")({
 function Index() {
   return (
     <div className="min-h-screen bg-paper font-body text-ink antialiased selection:bg-urgent selection:text-paper">
-      <header className="sticky top-0 z-50 border-b border-ink/10 bg-paper/90 backdrop-blur-md">
-        <div className="mx-auto flex h-16 max-w-[1440px] items-center justify-between px-5 lg:px-10">
-          <a href="#top" className="font-display text-base leading-none md:text-lg" aria-label="Noah’s Arc Foundation home">
-            NOAH’S ARC<span className="text-urgent">.</span>
-          </a>
-          <nav className="hidden items-center gap-8 text-sm font-semibold md:flex" aria-label="Main navigation">
-            <a href="#programs" className="transition-colors hover:text-urgent">Programs</a>
-            <a href="#impact" className="transition-colors hover:text-urgent">Impact</a>
-            <Link to="/team" className="transition-colors hover:text-urgent">Team</Link>
-            <Link to="/blog" className="transition-colors hover:text-urgent">Blog</Link>
-            <Link to="/news" className="transition-colors hover:text-urgent">News</Link>
-            <Link to="/contact" className="transition-colors hover:text-urgent">Contact</Link>
-          </nav>
-          <Link to="/donate" className="bg-urgent px-5 py-2.5 font-display text-xs text-paper transition-colors hover:bg-ink md:text-sm">
-            DONATE
-          </Link>
-        </div>
-      </header>
+      <SiteHeader />
 
       <main id="top">
         <section className="relative min-h-[760px] overflow-hidden md:h-[92vh] md:min-h-[720px]">
@@ -107,7 +91,7 @@ function Index() {
               </h1>
               <div className="rise mt-7 flex flex-wrap items-center gap-3 [animation-delay:300ms]">
                 <Link to="/donate" className="bg-urgent px-7 py-3.5 font-display text-sm text-paper transition-colors hover:bg-ink md:text-base">Donate Now</Link>
-                <a href="#programs" className="border-2 border-ink px-7 py-3 font-display text-sm transition-colors hover:bg-ink hover:text-paper md:text-base">Explore Programs</a>
+                <Link to="/programs" className="border-2 border-ink px-7 py-3 font-display text-sm transition-colors hover:bg-ink hover:text-paper md:text-base">Explore Programs</Link>
               </div>
             </div>
           </div>
@@ -135,7 +119,7 @@ function Index() {
             </div>
             <div className="divide-y divide-paper/15 border-y border-paper/15">
               {programs.map((program) => (
-                <a key={program.title} href={program.href} className="program-row group grid items-center gap-7 py-10 md:grid-cols-12 md:gap-10">
+                <Link key={program.title} to={program.title === "The Girls League" ? "/programs/girls-league" : program.title === "Expression from the Inside™" ? "/programs/expression" : "/programs/ladies-of-the-arc"} className="program-row group grid items-center gap-7 py-10 md:grid-cols-12 md:gap-10">
                   <div className={`md:col-span-7 ${program.imageFirst ? "md:order-2" : ""}`}>
                     <p className="mb-3 font-display text-xs uppercase text-gold md:text-sm">{program.number} — {program.label}</p>
                     <h3 className="max-w-[18ch] text-balance font-display text-[clamp(1.8rem,3.5vw,2.8rem)] leading-none">{program.title}</h3>
@@ -145,7 +129,7 @@ function Index() {
                   <div className={`md:col-span-5 ${program.imageFirst ? "md:order-1" : ""}`}>
                     <img src={program.image} alt={program.alt} width={1200} height={912} loading="lazy" className="aspect-[4/3] w-full object-cover grayscale-[18%] transition duration-500 group-hover:grayscale-0" />
                   </div>
-                </a>
+                </Link>
               ))}
             </div>
           </div>
@@ -172,7 +156,7 @@ function Index() {
               <p className="mt-6 max-w-[58ch] text-lg leading-relaxed text-ink/70">
                 Since 2010, Noah’s Arc Foundation has worked alongside community-based violence interrupters, artists, families, and young people to make a positive and lasting impact.
               </p>
-              <a href={`${siteUrl}/about-us`} className="mt-8 inline-flex border-2 border-ink px-7 py-3 font-display text-sm transition-colors hover:bg-ink hover:text-paper">Our Story</a>
+              <Link to="/founders" className="mt-8 inline-flex border-2 border-ink px-7 py-3 font-display text-sm transition-colors hover:bg-ink hover:text-paper">Our Story</Link>
             </div>
             <div className="lg:col-span-5">
               <img src={foundersImage} alt="Portrait representing Noah’s Arc Foundation’s founders in a community art space" width={1024} height={1024} loading="lazy" className="aspect-square w-full object-cover" />
@@ -193,24 +177,7 @@ function Index() {
         </section>
       </main>
 
-      <footer id="contact" className="bg-ink text-paper">
-        <div className="mx-auto max-w-[1440px] px-5 py-14 lg:px-10">
-          <div className="flex flex-col justify-between gap-8 md:flex-row md:items-end">
-            <div><p className="font-display text-2xl">NOAH’S ARC<span className="text-urgent">.</span></p><p className="mt-2 max-w-[40ch] text-sm text-paper/60">Chicago, Illinois · Creating positive change through art and sports.</p></div>
-            <div className="flex flex-wrap gap-x-8 gap-y-3 text-sm text-paper/70">
-              <a href={`${siteUrl}/our-programs`} className="transition-colors hover:text-gold">Programs</a>
-              <Link to="/blog" className="transition-colors hover:text-gold">Blog</Link>
-              <Link to="/donate" className="transition-colors hover:text-gold">Donate</Link>
-              <Link to="/news" className="transition-colors hover:text-gold">News</Link>
-              <Link to="/contact" className="transition-colors hover:text-gold">Contact</Link>
-            </div>
-          </div>
-          <div className="mt-10 flex flex-col justify-between gap-2 border-t border-paper/15 pt-6 text-xs text-paper/40 md:flex-row">
-            <p>© 2026 Noah’s Arc Foundation. All rights reserved.</p>
-            <p>Creating positive change through art and sports.</p>
-          </div>
-        </div>
-      </footer>
+      <SiteFooter />
       <NewsletterPopup />
     </div>
   );

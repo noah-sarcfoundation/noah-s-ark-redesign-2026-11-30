@@ -14,7 +14,7 @@ export const Route = createFileRoute("/donate")({
     { property: "og:description", content: "Help create spaces where Chicago youth and families can heal, connect, and thrive." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary_large_image" },
-  ]}),
+  ], links: [{ rel: "canonical", href: "/donate" }] }),
   component: DonatePage,
 });
 

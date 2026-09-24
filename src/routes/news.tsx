@@ -20,7 +20,7 @@ export const Route = createFileRoute("/news")({
     { property: "og:description", content: "Explore visual stories and updates from Noah’s Arc Foundation programs." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary_large_image" },
-  ]}),
+  ], links: [{ rel: "canonical", href: "/news" }] }),
   component: NewsPage,
 });
 

@@ -13,7 +13,7 @@ export const Route = createFileRoute("/contact")({
     { property: "og:description", content: "Reach the Noah’s Arc Foundation team and help create positive change through art and sports." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary_large_image" },
-  ]}),
+  ], links: [{ rel: "canonical", href: "/contact" }] }),
   component: ContactPage,
 });
 
