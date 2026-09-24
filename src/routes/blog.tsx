@@ -19,7 +19,7 @@ export const Route = createFileRoute("/blog")({
     { property: "og:description", content: "Follow the people, programs, and community moments shaping Noah’s Arc Foundation." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary_large_image" },
-  ]}),
+  ], links: [{ rel: "canonical", href: "/blog" }] }),
   component: BlogPage,
 });
 

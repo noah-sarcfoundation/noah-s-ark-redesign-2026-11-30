@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { Mail, Menu, X } from "lucide-react";
+import { ChevronDown, Mail, Menu, X } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
 
 import { Button } from "@/components/ui/button";
@@ -21,9 +21,10 @@ export function SiteHeader() {
         <Link to="/" className="font-display text-base leading-none md:text-lg" aria-label="Noah’s Arc Foundation home">
           NOAH’S ARC<span className="text-urgent">.</span>
         </Link>
-        <nav className="hidden items-center gap-7 text-sm font-semibold lg:flex" aria-label="Main navigation">
-          <Link to="/team" activeProps={{ className: "text-urgent" }} className="transition-colors hover:text-urgent">Team</Link>
-          <Link to="/blog" activeProps={{ className: "text-urgent" }} className="transition-colors hover:text-urgent">Blog</Link>
+        <nav className="hidden items-center gap-6 text-sm font-semibold lg:flex" aria-label="Main navigation">
+          <details className="group relative"><summary className="flex cursor-pointer list-none items-center gap-1 px-2 py-2 [&::-webkit-details-marker]:hidden">About <ChevronDown className="size-4 transition-transform group-open:rotate-180" /></summary><div className="absolute left-0 top-full z-50 grid w-52 border border-ink/15 bg-paper p-2 shadow-lg"><Link to="/mission" className="px-3 py-2 hover:bg-ink/5">Our Mission</Link><Link to="/founders" className="px-3 py-2 hover:bg-ink/5">Our Founders</Link><Link to="/team" className="px-3 py-2 hover:bg-ink/5">Board Members</Link></div></details>
+          <details className="group relative"><summary className="flex cursor-pointer list-none items-center gap-1 px-2 py-2 [&::-webkit-details-marker]:hidden">Programs <ChevronDown className="size-4 transition-transform group-open:rotate-180" /></summary><div className="absolute left-0 top-full z-50 grid w-64 border border-ink/15 bg-paper p-2 shadow-lg"><Link to="/programs" className="px-3 py-2 hover:bg-ink/5">All Programs</Link><Link to="/programs/expression" className="px-3 py-2 hover:bg-ink/5">Expression from the Inside™</Link><Link to="/programs/girls-league" className="px-3 py-2 hover:bg-ink/5">NAF Girls League</Link><Link to="/programs/ladies-of-the-arc" className="px-3 py-2 hover:bg-ink/5">Ladies of the Arc</Link><Link to="/rock-your-drop" className="px-3 py-2 hover:bg-ink/5">Rock Your Drop</Link></div></details>
+          <Link to="/blog" activeProps={{ className: "text-urgent" }} className="transition-colors hover:text-urgent">Stories</Link>
           <Link to="/news" activeProps={{ className: "text-urgent" }} className="transition-colors hover:text-urgent">News</Link>
           <Link to="/contact" activeProps={{ className: "text-urgent" }} className="transition-colors hover:text-urgent">Contact</Link>
         </nav>
@@ -46,8 +47,17 @@ export function SiteHeader() {
       </div>
       {menuOpen ? (
         <nav className="grid border-t border-ink/10 bg-paper px-5 py-3 font-semibold lg:hidden" aria-label="Mobile navigation">
-          <Link to="/team" className="py-3" onClick={() => setMenuOpen(false)}>Team</Link>
-          <Link to="/blog" className="py-3" onClick={() => setMenuOpen(false)}>Blog</Link>
+          <p className="pt-3 text-xs uppercase text-urgent">About</p>
+          <Link to="/mission" className="py-2" onClick={() => setMenuOpen(false)}>Our Mission</Link>
+          <Link to="/founders" className="py-2" onClick={() => setMenuOpen(false)}>Our Founders</Link>
+          <Link to="/team" className="py-2" onClick={() => setMenuOpen(false)}>Board Members</Link>
+          <p className="pt-3 text-xs uppercase text-urgent">Programs</p>
+          <Link to="/programs" className="py-2" onClick={() => setMenuOpen(false)}>All Programs</Link>
+          <Link to="/programs/expression" className="py-2" onClick={() => setMenuOpen(false)}>Expression from the Inside™</Link>
+          <Link to="/programs/girls-league" className="py-2" onClick={() => setMenuOpen(false)}>NAF Girls League</Link>
+          <Link to="/programs/ladies-of-the-arc" className="py-2" onClick={() => setMenuOpen(false)}>Ladies of the Arc</Link>
+          <Link to="/rock-your-drop" className="py-2" onClick={() => setMenuOpen(false)}>Rock Your Drop</Link>
+          <Link to="/blog" className="py-3" onClick={() => setMenuOpen(false)}>Stories</Link>
           <Link to="/news" className="py-3" onClick={() => setMenuOpen(false)}>News</Link>
           <Link to="/contact" className="py-3" onClick={() => setMenuOpen(false)}>Contact</Link>
         </nav>
@@ -66,7 +76,9 @@ export function SiteFooter() {
             <p className="mt-2 max-w-[42ch] text-sm text-paper/60">Chicago, Illinois · Creating positive change through art and sports.</p>
           </div>
           <div className="flex flex-wrap gap-x-8 gap-y-3 text-sm text-paper/70">
-            <Link to="/blog" className="transition-colors hover:text-gold">Blog</Link>
+            <Link to="/mission" className="transition-colors hover:text-gold">Mission</Link>
+            <Link to="/programs" className="transition-colors hover:text-gold">Programs</Link>
+            <Link to="/blog" className="transition-colors hover:text-gold">Stories</Link>
             <Link to="/news" className="transition-colors hover:text-gold">News</Link>
             <Link to="/donate" className="transition-colors hover:text-gold">Donate</Link>
             <Link to="/contact" className="transition-colors hover:text-gold">Contact</Link>
