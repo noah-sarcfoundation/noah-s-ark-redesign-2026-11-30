@@ -3,6 +3,7 @@ import { ChevronDown, Mail, Menu, X } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
 
 import { Button } from "@/components/ui/button";
+import logo from "@/assets/noahs-arc-foundation-logo.asset.json";
 import {
   Dialog,
   DialogClose,
@@ -18,8 +19,8 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-ink/10 bg-paper/95 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-[1440px] items-center justify-between px-5 lg:px-10">
-        <Link to="/" className="font-display text-base leading-none md:text-lg" aria-label="Noah’s Arc Foundation home">
-          NOAH’S ARC<span className="text-urgent">.</span>
+        <Link to="/" className="grid size-14 place-items-center bg-ink" aria-label="Noah’s Arc Foundation home">
+          <img src={logo.url} alt="Noah’s Arc Foundation" className="size-12 object-contain" />
         </Link>
         <nav className="hidden items-center gap-6 text-sm font-semibold lg:flex" aria-label="Main navigation">
           <details className="group relative"><summary className="flex cursor-pointer list-none items-center gap-1 px-2 py-2 [&::-webkit-details-marker]:hidden">About <ChevronDown className="size-4 transition-transform group-open:rotate-180" /></summary><div className="absolute left-0 top-full z-50 grid w-52 border border-ink/15 bg-paper p-2 shadow-lg"><Link to="/mission" className="px-3 py-2 hover:bg-ink/5">Our Mission</Link><Link to="/founders" className="px-3 py-2 hover:bg-ink/5">Our Founders</Link><Link to="/team" className="px-3 py-2 hover:bg-ink/5">Board Members</Link></div></details>
@@ -72,7 +73,7 @@ export function SiteFooter() {
       <div className="mx-auto max-w-[1440px] px-5 py-14 lg:px-10">
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-end">
           <div>
-            <p className="font-display text-2xl">NOAH’S ARC<span className="text-urgent">.</span></p>
+            <img src={logo.url} alt="Noah’s Arc Foundation" className="size-28 object-contain" />
             <p className="mt-2 max-w-[42ch] text-sm text-paper/60">Chicago, Illinois · Creating positive change through art and sports.</p>
           </div>
           <div className="flex flex-wrap gap-x-8 gap-y-3 text-sm text-paper/70">
