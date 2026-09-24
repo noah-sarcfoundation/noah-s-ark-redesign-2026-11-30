@@ -27,7 +27,7 @@ function ContactPage() {
           <p className="mt-7 max-w-[45ch] text-lg leading-relaxed text-ink/70">Questions about programs, partnerships, events, or ways to get involved? Reach out to the foundation team.</p>
           <div className="mt-10 grid gap-5 border-y border-ink/15 py-8">
             <a href="mailto:contactus@noahsarcfoundation.org" className="flex items-center gap-3 text-lg font-semibold hover:text-urgent"><Mail /> contactus@noahsarcfoundation.org</a>
-            <p className="flex items-center gap-3 text-lg"><MapPin /> Chicago, Illinois</p>
+            <p className="flex items-center gap-3 text-lg"><MapPin /> 1932 S. Halsted, #101, Chicago, IL 60608</p>
           </div>
           <Button asChild className="mt-8 h-12 rounded-none bg-urgent px-6 font-display text-paper shadow-none hover:bg-ink">
             <a href="mailto:contactus@noahsarcfoundation.org">Send an email</a>

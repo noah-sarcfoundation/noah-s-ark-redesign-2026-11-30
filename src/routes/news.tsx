@@ -8,9 +8,9 @@ import { PageIntro, PageShell } from "@/components/site-shell";
 
 const siteUrl = "https://noahsarcfoundation.org";
 const newsItems = [
-  { title: "Ladies of the Arc", type: "Impact story", image: ladiesImage, alt: "Women painting together", href: `${siteUrl}/portfolio-item/the-ladies-of-the-arc/` },
-  { title: "The Girls League", type: "Program update", image: girlsImage, alt: "Young women in a basketball huddle", href: `${siteUrl}/portfolio-item/noahs-arc-foundation-naf-girls-league/` },
-  { title: "Expression from the Inside™", type: "Program story", image: expressionImage, alt: "Young artists creating together", href: `${siteUrl}/portfolio-item/expression-from-the-inside` },
+  { title: "Mothers of gunshot victims find solace in art", type: "Block Club Chicago", image: ladiesImage, alt: "Women painting together", href: "https://blockclubchicago.org/2025/06/03/mothers-of-gunshot-victims-find-solace-in-art-classes-led-by-joakim-noahs-mom/" },
+  { title: "Art and sports workshop brings Chicago youth together", type: "Chicago Defender", image: girlsImage, alt: "Young women in a basketball huddle", href: "https://chicagodefender.com/noahs-arc-foundation-and-mothers-affected-by-gun-violence-host-art-and-sports-workshop-for-chicago-youth/" },
+  { title: "Art helps mothers cope with loved ones lost", type: "WGN", image: expressionImage, alt: "Young artists creating together", href: "https://wgntv.com/news/features/south-side-foundation-helps-mothers-cope-with-loved-ones-lost-through-art/" },
 ];
 
 export const Route = createFileRoute("/news")({
