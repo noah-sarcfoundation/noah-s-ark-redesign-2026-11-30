@@ -1,6 +1,6 @@
 # Roadmap
 
-- [ ] Confirm missing team content, email provider, article assets, product assets, and Illinois shipping terms
-- [ ] Add Team, Donate, Contact, Blog, News, and Rock Your Drop pages
-- [ ] Add email sign-up popup with Donate link and selected provider integration
+- [ ] Receive approved Team profiles/photos, Rock Your Drop photos, and exact Illinois shipping terms
+- [x] Add Team, Donate, Contact, Blog, News, and Rock Your Drop pages
+- [ ] Connect the completed email sign-up popup after MailerLite account details are supplied
 - [ ] Verify all pages on desktop and mobile

@@ -6,7 +6,6 @@ import ladiesImage from "@/assets/lotta-cohort.jpg";
 import expressionImage from "@/assets/expression-art.jpg";
 import { PageIntro, PageShell } from "@/components/site-shell";
 
-const siteUrl = "https://noahsarcfoundation.org";
 const newsItems = [
   { title: "Mothers of gunshot victims find solace in art", type: "Block Club Chicago", image: ladiesImage, alt: "Women painting together", href: "https://blockclubchicago.org/2025/06/03/mothers-of-gunshot-victims-find-solace-in-art-classes-led-by-joakim-noahs-mom/" },
   { title: "Art and sports workshop brings Chicago youth together", type: "Chicago Defender", image: girlsImage, alt: "Young women in a basketball huddle", href: "https://chicagodefender.com/noahs-arc-foundation-and-mothers-affected-by-gun-violence-host-art-and-sports-workshop-for-chicago-youth/" },
