@@ -73,20 +73,20 @@ function Index() {
       <SiteHeader />
 
       <main id="top">
-        <section className="relative min-h-[760px] overflow-hidden md:h-[92vh] md:min-h-[720px]">
+        <section className="relative flex min-h-[760px] flex-col overflow-hidden md:h-[calc(100vh-4rem)] md:min-h-[780px]">
           <img
             src={heroImage}
             alt="Young women sharing a joyful moment on a basketball court"
             width={1920}
             height={1088}
             fetchPriority="high"
-            className="absolute inset-0 h-[54%] w-full object-cover object-center md:h-[66%]"
+            className="absolute inset-0 h-[54%] w-full object-cover object-center md:h-[68%]"
           />
-          <div className="absolute inset-x-0 top-0 h-[54%] bg-ink/20 md:h-[66%]" />
+          <div className="absolute inset-x-0 top-0 h-[54%] bg-ink/20 md:h-[68%]" />
           <div className="absolute inset-x-0 bottom-0 bg-paper">
-            <div className="mx-auto max-w-[1440px] px-5 py-9 lg:px-10 lg:py-12">
+            <div className="mx-auto max-w-[1440px] px-5 py-9 lg:px-10 lg:py-14">
               <p className="rise font-display text-xs uppercase text-urgent [animation-delay:100ms] md:text-sm">Chicago · Est. 2010</p>
-              <h1 className="rise mt-4 max-w-[12ch] text-balance font-display text-[clamp(3rem,9vw,8.5rem)] leading-[0.92] text-ink [animation-delay:200ms]">
+              <h1 className="rise mt-4 max-w-[16ch] text-balance font-display text-[clamp(3rem,8vw,8.5rem)] leading-[0.92] text-ink [animation-delay:200ms]">
                 Art &amp; Sports<br /><span className="text-urgent">Build</span> the Block.
               </h1>
               <div className="rise mt-7 flex flex-wrap items-center gap-3 [animation-delay:300ms]">
