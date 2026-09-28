@@ -111,7 +111,7 @@ function Index() {
           </div>
         </section>
 
-        <section id="programs" className="scroll-mt-16 bg-ink text-paper">
+        <section id="programs" className="scroll-mt-16 overflow-x-clip bg-ink text-paper">
           <div className="mx-auto max-w-[1440px] px-5 py-20 lg:px-10 lg:py-28">
             <div className="mb-12 flex items-end justify-between lg:mb-14">
               <h2 className="text-balance font-display text-[clamp(2.5rem,6vw,5rem)] leading-none">Three Programs.<br />One Arc.</h2>
