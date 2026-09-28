@@ -76,7 +76,7 @@ function ContactPage() {
             <p className="mt-6 max-w-[42ch] leading-relaxed text-ink/70">Fill out the form and the foundation team will get back to you. Your message opens in your own email app, addressed to us — nothing is sent until you press send there.</p>
           </div>
           <form noValidate onSubmit={handleSubmit} className="grid gap-6 lg:col-span-8 lg:grid-cols-2">
-            <Field label="Your name" error={errors.name} className="lg:col-span-1">
+            <Field label="Your name" error={errors["name"]} className="lg:col-span-1">
               <input
                 type="text"
                 value={form.name}
@@ -87,7 +87,7 @@ function ContactPage() {
                 placeholder="Jane Doe"
               />
             </Field>
-            <Field label="Email address" error={errors.email} className="lg:col-span-1">
+            <Field label="Email address" error={errors["email"]} className="lg:col-span-1">
               <input
                 type="email"
                 value={form.email}
@@ -107,7 +107,7 @@ function ContactPage() {
                 {TOPICS.map((topic) => <option key={topic} value={topic}>{topic}</option>)}
               </select>
             </Field>
-            <Field label="Message" error={errors.message} className="lg:col-span-2">
+            <Field label="Message" error={errors["message"]} className="lg:col-span-2">
               <textarea
                 value={form.message}
                 onChange={(e) => update("message", e.target.value)}
@@ -132,7 +132,7 @@ function ContactPage() {
 
 const inputClass = "w-full rounded-none border border-ink/25 bg-transparent px-4 py-3 text-base text-ink outline-none transition-colors placeholder:text-ink/40 focus:border-urgent";
 
-function Field({ label, error, className, children }: { label: string; error?: string; className?: string; children: React.ReactNode }) {
+function Field({ label, error, className, children }: { label: string; error?: string | undefined; className?: string; children: React.ReactNode }) {
   return (
     <label className={`grid gap-2 ${className ?? ""}`}>
       <span className="text-sm font-semibold uppercase tracking-wide text-ink/70">{label}</span>
