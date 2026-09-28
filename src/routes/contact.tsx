@@ -34,9 +34,9 @@ function ContactPage() {
   const handleSubmit = (event: React.FormEvent) => {
     event.preventDefault();
     const next: Record<string, string> = {};
-    if (form.name.trim().length < 2) next.name = "Please tell us your name.";
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(form.email.trim())) next.email = "Please enter a valid email address.";
-    if (form.message.trim().length < 10) next.message = "Please write a few words about your message.";
+    if (form.name.trim().length < 2) next["name"] = "Please tell us your name.";
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(form.email.trim())) next["email"] = "Please enter a valid email address.";
+    if (form.message.trim().length < 10) next["message"] = "Please write a few words about your message.";
     setErrors(next);
     if (Object.keys(next).length > 0) return;
 
