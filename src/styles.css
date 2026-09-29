@@ -37,14 +37,14 @@
 
 :root {
   --radius: 0;
-  --background: oklch(0.9585 0.0098 87.47);
+  --background: oklch(0.97 0.007 87.47);
   --foreground: oklch(0.2046 0 89.88);
-  --card: oklch(0.9585 0.0098 87.47);
+  --card: oklch(0.97 0.007 87.47);
   --card-foreground: oklch(0.2046 0 89.88);
-  --popover: oklch(0.9585 0.0098 87.47);
+  --popover: oklch(0.97 0.007 87.47);
   --popover-foreground: oklch(0.2046 0 89.88);
   --primary: oklch(0.5758 0.2088 29.48);
-  --primary-foreground: oklch(0.9585 0.0098 87.47);
+  --primary-foreground: oklch(0.97 0.007 87.47);
   --secondary: oklch(0.8198 0.1466 81.17);
   --secondary-foreground: oklch(0.2046 0 89.88);
   --muted: oklch(0.91 0.008 87.47);
@@ -56,7 +56,7 @@
   --input: oklch(0.2046 0 89.88 / 15%);
   --ring: oklch(0.5758 0.2088 29.48);
   --ink: oklch(0.2046 0 89.88);
-  --paper: oklch(0.9585 0.0098 87.47);
+  --paper: oklch(0.97 0.007 87.47);
   --urgent: oklch(0.5758 0.2088 29.48);
   --gold: oklch(0.8198 0.1466 81.17);
 }
