@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { ArrowRight } from "lucide-react";
 
 import expressionImage from "@/assets/expression-art.jpg";
 import foundersImage from "@/assets/founders.jpg";
@@ -73,26 +74,61 @@ function Index() {
       <SiteHeader />
 
       <main id="top">
-        <section className="relative flex min-h-[760px] flex-col overflow-hidden md:h-[calc(100vh-4rem)] md:min-h-[780px]">
+        <section className="relative isolate min-h-[calc(100svh-5rem)] overflow-hidden bg-ink text-paper md:min-h-[760px]">
           <img
             src={heroImage}
             alt="Young women sharing a joyful moment on a basketball court"
             width={1920}
             height={1088}
             fetchPriority="high"
-            className="absolute inset-0 h-[54%] w-full object-cover object-center md:h-[68%]"
+            className="absolute inset-0 h-full w-full object-cover object-center grayscale-[22%]"
           />
-          <div className="absolute inset-x-0 top-0 h-[54%] bg-ink/20 md:h-[68%]" />
-          <div className="absolute inset-x-0 bottom-0 bg-paper">
-            <div className="mx-auto max-w-[1440px] px-5 py-9 lg:px-10 lg:py-14">
-              <p className="rise font-display text-xs uppercase text-urgent [animation-delay:100ms] md:text-sm">Chicago · Est. 2010</p>
-              <h1 className="rise mt-4 max-w-[16ch] text-balance font-display text-[clamp(3rem,8vw,8.5rem)] leading-[0.92] text-ink [animation-delay:200ms]">
-                Art &amp; Sports<br /><span className="text-urgent">Build</span> the Block.
+          <div className="absolute inset-0 bg-ink/45" />
+          <div className="absolute inset-0 bg-[linear-gradient(90deg,var(--ink)_0%,transparent_72%)] opacity-80" />
+          <div className="relative z-10 mx-auto flex min-h-[calc(100svh-5rem)] max-w-[1440px] items-center px-5 pb-36 pt-20 lg:px-10">
+            <div className="max-w-4xl">
+              <div className="rise mb-7 h-1 w-14 bg-urgent [animation-delay:100ms]" />
+              <p className="rise font-display text-xs uppercase text-paper/70 [animation-delay:100ms] md:text-sm">Chicago · Est. 2010</p>
+              <h1 className="rise mt-5 max-w-[15ch] text-balance font-display text-[clamp(3.4rem,7.6vw,7.8rem)] leading-[0.92] text-paper [animation-delay:200ms]">
+                Believe in the <span className="text-gold">power</span> of youth.
               </h1>
-              <div className="rise mt-7 flex flex-wrap items-center gap-3 [animation-delay:300ms]">
-                <Link to="/donate" className="bg-urgent px-7 py-3.5 font-display text-sm text-paper transition-colors hover:bg-ink md:text-base">Donate Now</Link>
-                <Link to="/programs" className="border-2 border-ink px-7 py-3 font-display text-sm transition-colors hover:bg-ink hover:text-paper md:text-base">Explore Programs</Link>
+              <p className="rise mt-7 max-w-[53ch] text-lg leading-relaxed text-paper/80 [animation-delay:250ms] md:text-xl">
+                Noah’s Arc Foundation creates opportunities for young people and families to heal, connect, and thrive through art and sports.
+              </p>
+              <div className="rise mt-9 flex flex-wrap items-center gap-4 [animation-delay:300ms]">
+                <Link to="/donate" className="inline-flex min-h-14 items-center gap-3 bg-urgent px-8 font-display text-sm text-paper transition-colors hover:bg-paper hover:text-ink md:text-base">Donate Now <ArrowRight className="size-5" /></Link>
+                <Link to="/mission" className="inline-flex min-h-14 items-center gap-3 border border-paper/50 px-8 font-display text-sm transition-colors hover:border-paper hover:bg-paper hover:text-ink md:text-base">Explore Our Mission</Link>
               </div>
+            </div>
+          </div>
+          <div className="absolute inset-x-0 bottom-0 z-10 border-t border-paper/25 bg-ink/80 backdrop-blur-sm">
+            <div className="mx-auto grid max-w-[1440px] grid-cols-2 gap-5 px-5 py-5 text-xs uppercase lg:grid-cols-[1fr_1fr_2fr] lg:px-10">
+              <div><p className="text-paper/45">Location</p><p className="mt-1 font-semibold text-paper">Chicago, Illinois</p></div>
+              <div><p className="text-paper/45">Focus</p><p className="mt-1 font-semibold text-paper">Art &amp; Sports</p></div>
+              <p className="hidden self-end text-right text-paper/60 lg:block">Creating positive change, together.</p>
+            </div>
+          </div>
+        </section>
+
+        <section className="bg-urgent text-paper">
+          <div className="mx-auto grid max-w-[1440px] lg:grid-cols-12">
+            <div className="border-b border-paper/20 px-5 py-14 lg:col-span-5 lg:border-b-0 lg:border-r lg:px-10 lg:py-20">
+              <p className="font-display text-xs uppercase text-paper/65">Give with purpose</p>
+              <h2 className="mt-5 max-w-[13ch] text-balance font-display text-[clamp(2.4rem,5vw,4.8rem)] leading-[0.98]">Your gift moves the work forward.</h2>
+              <Link to="/donate" className="mt-8 inline-flex items-center gap-3 border-b border-paper pb-1 font-display">See how to help <ArrowRight className="size-5" /></Link>
+            </div>
+            <div className="grid lg:col-span-7 sm:grid-cols-3">
+              {[
+                ["01", "Expressive arts", "Trauma-informed workshops create room for expression and healing."],
+                ["02", "Youth sports", "Programs help young people build confidence, connection, and possibility."],
+                ["03", "Community healing", "Families and neighbors find spaces to gather, reflect, and grow."],
+              ].map(([number, title, copy]) => (
+                <div key={number} className="border-b border-paper/20 px-5 py-10 last:border-b-0 sm:border-b-0 sm:border-r sm:last:border-r-0 lg:px-7 lg:py-20">
+                  <p className="font-display text-xs text-paper/55">{number}</p>
+                  <h3 className="mt-8 font-display text-2xl leading-none">{title}</h3>
+                  <p className="mt-4 leading-relaxed text-paper/75">{copy}</p>
+                </div>
+              ))}
             </div>
           </div>
         </section>
@@ -101,12 +137,8 @@ function Index() {
           <div className="grid gap-8 lg:grid-cols-12 lg:gap-10">
             <div className="lg:col-span-4"><p className="section-label">(a) Mission</p></div>
             <div className="lg:col-span-8">
-              <h2 className="max-w-[21ch] text-balance font-display text-[clamp(1.9rem,4vw,3.25rem)] leading-[1.07]">
-                Engage through art. Unite through sports. Honor the people creating change.
-              </h2>
-              <p className="mt-6 max-w-[62ch] text-lg leading-relaxed text-ink/70">
-                Noah’s Arc Foundation offers trauma-informed expressive art workshops and sports programming that give youth and families space for personal growth, connection, and possibility.
-              </p>
+              <h2 className="max-w-[21ch] text-balance font-display text-[clamp(1.9rem,4vw,3.25rem)] leading-[1.07]">Engage through art. Unite through sports. Honor the people creating change.</h2>
+              <p className="mt-6 max-w-[62ch] text-lg leading-relaxed text-ink/70">Noah’s Arc Foundation offers trauma-informed expressive art workshops and sports programming that give youth and families space for personal growth, connection, and possibility.</p>
             </div>
           </div>
         </section>

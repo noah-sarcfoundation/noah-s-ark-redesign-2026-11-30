@@ -3,7 +3,8 @@ import { ChevronDown, Mail, Menu, X } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
 
 import { Button } from "@/components/ui/button";
-import logo from "@/assets/noahs-arc-foundation-logo.asset.json";
+import logoDark from "@/assets/naf-logo-dark.png.asset.json";
+import logoLight from "@/assets/naf-logo-light.png.asset.json";
 import {
   Dialog,
   DialogClose,
@@ -18,11 +19,11 @@ export function SiteHeader() {
   const [menuOpen, setMenuOpen] = useState(false);
   return (
     <header className="sticky top-0 z-40 border-b border-ink/10 bg-paper/95 backdrop-blur-md">
-      <div className="mx-auto flex h-16 max-w-[1440px] items-center justify-between px-5 lg:px-10">
-        <Link to="/" className="grid size-14 place-items-center bg-ink" aria-label="Noah’s Arc Foundation home">
-          <img src={logo.url} alt="Noah’s Arc Foundation" className="size-12 object-contain" />
+      <div className="mx-auto flex h-20 max-w-[1440px] items-center justify-between gap-5 px-5 lg:px-10">
+        <Link to="/" className="flex min-w-0 items-center" aria-label="Noah’s Arc Foundation home">
+          <img src={logoDark.url} alt="Noah’s Arc Foundation" className="h-auto w-[220px] max-w-[58vw] object-contain object-left sm:w-[270px]" />
         </Link>
-        <nav className="hidden items-center gap-6 text-sm font-semibold lg:flex" aria-label="Main navigation">
+        <nav className="hidden items-center gap-6 text-sm font-semibold xl:flex" aria-label="Main navigation">
           <details className="group relative"><summary className="flex cursor-pointer list-none items-center gap-1 px-2 py-2 [&::-webkit-details-marker]:hidden">About <ChevronDown className="size-4 transition-transform group-open:rotate-180" /></summary><div className="absolute left-0 top-full z-50 grid w-52 border border-ink/15 bg-paper p-2 shadow-lg"><Link to="/mission" className="px-3 py-2 hover:bg-ink/5">Our Mission</Link><Link to="/founders" className="px-3 py-2 hover:bg-ink/5">Our Founders</Link><Link to="/team" className="px-3 py-2 hover:bg-ink/5">Board Members</Link></div></details>
           <details className="group relative"><summary className="flex cursor-pointer list-none items-center gap-1 px-2 py-2 [&::-webkit-details-marker]:hidden">Programs <ChevronDown className="size-4 transition-transform group-open:rotate-180" /></summary><div className="absolute left-0 top-full z-50 grid w-64 border border-ink/15 bg-paper p-2 shadow-lg"><Link to="/programs" className="px-3 py-2 hover:bg-ink/5">All Programs</Link><Link to="/programs/expression" className="px-3 py-2 hover:bg-ink/5">Expression from the Inside™</Link><Link to="/programs/girls-league" className="px-3 py-2 hover:bg-ink/5">NAF Girls League</Link><Link to="/programs/ladies-of-the-arc" className="px-3 py-2 hover:bg-ink/5">Ladies of the Arc</Link><Link to="/rock-your-drop" className="px-3 py-2 hover:bg-ink/5">Rock Your Drop</Link></div></details>
           <Link to="/blog" activeProps={{ className: "text-urgent" }} className="transition-colors hover:text-urgent">Stories</Link>
@@ -37,7 +38,7 @@ export function SiteHeader() {
             type="button"
             variant="ghost"
             size="icon"
-            className="rounded-none lg:hidden"
+             className="rounded-none xl:hidden"
             aria-label={menuOpen ? "Close menu" : "Open menu"}
             aria-expanded={menuOpen}
             onClick={() => setMenuOpen((value) => !value)}
@@ -47,7 +48,7 @@ export function SiteHeader() {
         </div>
       </div>
       {menuOpen ? (
-        <nav className="grid border-t border-ink/10 bg-paper px-5 py-3 font-semibold lg:hidden" aria-label="Mobile navigation">
+        <nav className="grid max-h-[calc(100vh-5rem)] overflow-y-auto border-t border-ink/10 bg-paper px-5 py-3 font-semibold xl:hidden" aria-label="Mobile navigation">
           <p className="pt-3 text-xs uppercase text-urgent">About</p>
           <Link to="/mission" className="py-2" onClick={() => setMenuOpen(false)}>Our Mission</Link>
           <Link to="/founders" className="py-2" onClick={() => setMenuOpen(false)}>Our Founders</Link>
@@ -73,7 +74,7 @@ export function SiteFooter() {
       <div className="mx-auto max-w-[1440px] px-5 py-14 lg:px-10">
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-end">
           <div>
-            <img src={logo.url} alt="Noah’s Arc Foundation" className="size-28 object-contain" />
+             <img src={logoLight.url} alt="Noah’s Arc Foundation" className="h-auto w-full max-w-sm object-contain object-left" />
             <p className="mt-2 max-w-[42ch] text-sm text-paper/60">Chicago, Illinois · Creating positive change through art and sports.</p>
           </div>
           <div className="flex flex-wrap gap-x-8 gap-y-3 text-sm text-paper/70">
