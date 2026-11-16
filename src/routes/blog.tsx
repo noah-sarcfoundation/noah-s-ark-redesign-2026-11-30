@@ -3,6 +3,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import girlsImage from "@/assets/girls-league-story.jpg";
 import ladiesImage from "@/assets/lotta-cohort.jpg";
 import dropImage from "@/assets/founders.jpg";
+import heroAsset from "@/assets/blog-artists-hero.webp.asset.json";
 import { PageIntro, PageShell } from "@/components/site-shell";
 
 const stories = [
@@ -26,7 +27,7 @@ export const Route = createFileRoute("/blog")({
 function BlogPage() {
   return (
     <PageShell>
-      <PageIntro label="The Blog" title="From the Arc." copy="Program updates, impact stories, and organizational news from the people creating positive change through art and sports." />
+      <PageIntro label="The Blog" title="From the Arc." copy="Program updates, impact stories, and organizational news from the people creating positive change through art and sports." image={heroAsset.url} imageAlt="Young artists and families holding up their artwork at a Noah’s Arc Foundation workshop" />
       <article className="mx-auto max-w-[1440px] border-b border-ink/15 px-5 py-16 lg:px-10 lg:py-24">
         <div className="grid gap-8 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-4"><p className="section-label">Program Updates</p><p className="mt-3 font-display text-sm uppercase text-urgent"><time dateTime="2026-11">November 2026</time></p></div>

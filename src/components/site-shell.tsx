@@ -149,7 +149,20 @@ export function PageShell({ children }: { children: ReactNode }) {
   );
 }
 
-export function PageIntro({ label, title, copy }: { label: string; title: string; copy: string }) {
+export function PageIntro({ label, title, copy, image, imageAlt = "" }: { label: string; title: string; copy: string; image?: string; imageAlt?: string }) {
+  if (image) {
+    return (
+      <section className="relative isolate flex min-h-[520px] items-end overflow-hidden bg-ink text-paper lg:min-h-[640px]">
+        <img src={image} alt={imageAlt} width={1800} height={1200} className="absolute inset-0 -z-10 h-full w-full object-cover" />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-t from-ink via-ink/60 to-ink/10" />
+        <div className="mx-auto w-full max-w-[1440px] px-5 py-14 lg:px-10 lg:py-20">
+          <p className="font-display text-xs uppercase text-gold md:text-sm">{label}</p>
+          <h1 className="mt-5 max-w-[14ch] text-balance font-display text-[clamp(3rem,8vw,7rem)] leading-[0.93]">{title}</h1>
+          <p className="mt-7 max-w-[62ch] text-lg leading-relaxed text-paper/80 md:text-xl">{copy}</p>
+        </div>
+      </section>
+    );
+  }
   return (
     <section className="border-b border-ink/15">
       <div className="mx-auto max-w-[1440px] px-5 py-16 lg:px-10 lg:py-24">
