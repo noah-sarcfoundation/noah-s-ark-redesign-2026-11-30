@@ -28,13 +28,14 @@ export const Route = createFileRoute("/mission")({
 function MissionPage() {
   return (
     <PageShell>
-      <section className="border-b border-ink/15">
-        <div className="mx-auto max-w-[1440px] px-5 py-16 lg:px-10 lg:py-24">
+      <section className="relative isolate flex min-h-[520px] items-end overflow-hidden bg-ink text-paper lg:min-h-[640px]">
+        <img src={missionAsset.url} alt="Youth and mentors gathered together at a Noah’s Arc Foundation program" width={1800} height={1201} className="absolute inset-0 -z-10 h-full w-full object-cover" />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-t from-ink via-ink/55 to-ink/10" />
+        <div className="mx-auto w-full max-w-[1440px] px-5 py-14 lg:px-10 lg:py-20">
           <p className="font-display text-sm uppercase text-gold md:text-lg">Art - Sports - Healing - Empowerment</p>
           <h1 className="mt-5 max-w-[14ch] text-balance font-display text-[clamp(3rem,8vw,7rem)] leading-[0.93]">Our Mission &amp; Values</h1>
         </div>
       </section>
-      <img src={missionAsset.url} alt="Youth and mentors gathered together at a Noah’s Arc Foundation program" width={1800} height={1201} className="h-[48vh] min-h-[360px] w-full object-cover" />
       <section className="mx-auto grid max-w-[1440px] gap-10 px-5 py-20 lg:grid-cols-12 lg:px-10 lg:py-28">
         <p className="section-label lg:col-span-4">Our Mission</p>
         <div className="space-y-6 text-lg leading-relaxed text-ink/75 lg:col-span-8">
