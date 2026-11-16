@@ -10,6 +10,7 @@ import clinton from "@/assets/clinton-boyd.asset.json";
 import heather from "@/assets/heather-morris.asset.json";
 import joe from "@/assets/joe-montgomery.asset.json";
 import yolam from "@/assets/yolam-anderson-golhor.asset.json";
+import teamHero from "@/assets/team-community-hero.webp.asset.json";
 import { PageIntro, PageShell } from "@/components/site-shell";
 
 const board = [
@@ -35,4 +36,4 @@ export const Route = createFileRoute("/team")({
   ], links: [{ rel: "canonical", href: "/team" }] }), component: TeamPage,
 });
 
-function TeamPage() { return <PageShell><PageIntro label="About / Board" title="Champions of the mission." copy="A dedicated board brings visionary leadership, advocacy, and experience to Noah’s Arc Foundation’s work." /><section className="mx-auto grid max-w-[1440px] gap-x-7 gap-y-14 px-5 py-16 sm:grid-cols-2 lg:grid-cols-3 lg:px-10 lg:py-24">{board.map(member => <article key={member.name} className="border-t-4 border-ink pt-4"><img src={member.image} alt={`${member.name}, ${member.role}`} className="aspect-[4/3] w-full object-cover object-top" /><p className="mt-5 font-display text-xs uppercase text-urgent">{member.role}</p><h2 className="mt-2 font-display text-2xl leading-tight">{member.name}</h2><p className="mt-3 leading-relaxed text-ink/70">{member.bio}</p></article>)}</section></PageShell>; }
+function TeamPage() { return <PageShell><PageIntro label="About / Board" title="Champions of the mission." copy="A dedicated board brings visionary leadership, advocacy, and experience to Noah’s Arc Foundation’s work." image={teamHero.url} imageAlt="Noah’s Arc Foundation team members and partners at a community event" /><section className="mx-auto grid max-w-[1440px] gap-x-7 gap-y-14 px-5 py-16 sm:grid-cols-2 lg:grid-cols-3 lg:px-10 lg:py-24">{board.map(member => <article key={member.name} className="border-t-4 border-ink pt-4"><img src={member.image} alt={`${member.name}, ${member.role}`} className="aspect-[4/3] w-full object-cover object-top" /><p className="mt-5 font-display text-xs uppercase text-urgent">{member.role}</p><h2 className="mt-2 font-display text-2xl leading-tight">{member.name}</h2><p className="mt-3 leading-relaxed text-ink/70">{member.bio}</p></article>)}</section></PageShell>; }
