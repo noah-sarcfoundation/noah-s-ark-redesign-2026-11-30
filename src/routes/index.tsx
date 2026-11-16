@@ -139,6 +139,7 @@ function Index() {
             <div className="lg:col-span-8">
               <h2 className="max-w-[21ch] text-balance font-display text-[clamp(1.9rem,4vw,3.25rem)] leading-[1.07]">Engage through art. Unite through sports. Honor the people creating change.</h2>
               <p className="mt-6 max-w-[62ch] text-lg leading-relaxed text-ink/70">Noah’s Arc Foundation offers trauma-informed expressive art workshops and sports programming that give youth and families space for personal growth, connection, and possibility.</p>
+              <Link to="/mission" className="mt-8 inline-flex items-center gap-3 border-b-2 border-ink pb-1 font-display text-sm">EXPLORE OUR MISSION <ArrowRight className="size-4" /></Link>
             </div>
           </div>
         </section>
