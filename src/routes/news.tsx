@@ -4,6 +4,7 @@ import { ArrowUpRight } from "lucide-react";
 import girlsImage from "@/assets/girls-league-story.jpg";
 import ladiesImage from "@/assets/lotta-cohort.jpg";
 import expressionImage from "@/assets/expression-art.jpg";
+import newsHero from "@/assets/news-community-hero.webp.asset.json";
 import { PageIntro, PageShell } from "@/components/site-shell";
 
 const newsItems = [
@@ -28,6 +29,7 @@ function NewsPage() {
   return (
     <PageShell>
       <PageIntro label="Latest" title="News you can see." copy="Explore the programs, people, and ideas moving Noah’s Arc Foundation forward." />
+      <img src={newsHero.url} alt="Young people and coaches gathered in a gym at a Noah’s Arc Foundation program" width={1800} height={1201} className="h-[48vh] min-h-[320px] w-full object-cover" />
       <section className="bg-ink text-paper">
         <div className="mx-auto grid max-w-[1440px] gap-px bg-paper/15 md:grid-cols-3">
           {newsItems.map((item) => (

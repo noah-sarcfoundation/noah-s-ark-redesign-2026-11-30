@@ -30,7 +30,7 @@ export function ProgramPage({
             <p className="mt-7 max-w-[54ch] text-lg leading-relaxed text-paper/75 md:text-xl">{intro}</p>
           </div>
         </div>
-        <img src={image} alt={imageAlt} width={1408} height={1056} className="h-full min-h-[440px] w-full object-cover lg:col-span-5" />
+        <img src={image} alt={imageAlt} width={1800} height={1200} className="h-full min-h-[440px] w-full object-cover lg:col-span-5" />
       </section>
       {children}
       <section className="bg-urgent px-5 py-16 text-paper lg:px-10 lg:py-20">

@@ -1,11 +1,11 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 
-import expressionImage from "@/assets/expression-art.jpg";
+import expressionAsset from "@/assets/expression-cecilia-teaching.webp.asset.json";
 import foundersImage from "@/assets/founders.jpg";
-import girlsLeagueImage from "@/assets/girls-league.jpg";
+import girlsLeagueAsset from "@/assets/girls-league-team.webp.asset.json";
 import heroImage from "@/assets/noahs-arc-hero.jpg";
-import ladiesImage from "@/assets/ladies-arc.jpg";
+import ladiesAsset from "@/assets/ladies-gathering.webp.asset.json";
 import { NewsletterPopup, SiteFooter, SiteHeader } from "@/components/site-shell";
 
 const siteUrl = "https://noahsarcfoundation.org";
@@ -16,9 +16,9 @@ const programs = [
     label: "Youth Sports",
     title: "The Girls League",
     description:
-      "The Noah’s Arc Foundation Girls League creates safe, empowering pathways for young people to thrive—on and off the court.",
-    image: girlsLeagueImage,
-    alt: "Young women competing on a basketball court",
+      "Bringing girls together through basketball and leadership development to build confidence, discover strengths, and grow on and off the court.",
+    image: girlsLeagueAsset.url,
+    alt: "Girls League players gathered on the court in matching blue shirts",
     href: `${siteUrl}/portfolio-item/noahs-arc-foundation-naf-girls-league/`,
     imageFirst: false,
   },
@@ -27,20 +27,20 @@ const programs = [
     label: "Expressive Art",
     title: "Expression from the Inside™",
     description:
-      "Trauma-informed expressive art workshops help Chicago youth, families, and mothers affected by violence address trauma.",
-    image: expressionImage,
-    alt: "Young artists painting together in a community workshop",
+      "A trauma-informed expressive arts program nurturing self-expression, connection, and healing—helping participants explore their experiences and discover their own strengths.",
+    image: expressionAsset.url,
+    alt: "Cecilia Rodhe guiding young participants at an art workshop table",
     href: `${siteUrl}/portfolio-item/expression-from-the-inside`,
     imageFirst: true,
   },
   {
     number: "03",
-    label: "Community Healing",
+    label: "Community Empowerment",
     title: "Ladies of the Arc",
     description:
-      "A collective of mothers who have lost children to gun violence and use art to heal, connect, and carry their stories forward.",
-    image: ladiesImage,
-    alt: "Mothers and young people gathered in a community arts space",
+      "Where loss becomes art, and grief becomes community. A healing space for those who have lost loved ones to gun violence.",
+    image: ladiesAsset.url,
+    alt: "Ladies of the Arc members gathered together in a community space",
     href: `${siteUrl}/portfolio-item/the-ladies-of-the-arc/`,
     imageFirst: false,
   },
@@ -88,16 +88,16 @@ function Index() {
           <div className="relative z-10 mx-auto flex min-h-[calc(100svh-5rem)] max-w-[1440px] items-center px-5 pb-36 pt-20 lg:px-10">
             <div className="max-w-4xl">
               <div className="rise mb-7 h-1 w-14 bg-urgent [animation-delay:100ms]" />
-              <p className="rise font-display text-xs uppercase text-paper/70 [animation-delay:100ms] md:text-sm">Chicago · Est. 2010</p>
-              <h1 className="rise mt-5 max-w-[15ch] text-balance font-display text-[clamp(3.4rem,7.6vw,7.8rem)] leading-[0.92] text-paper [animation-delay:200ms]">
-                Believe in the <span className="text-gold">power</span> of youth.
+              <p className="rise font-display text-lg uppercase tracking-wide text-gold [animation-delay:100ms] md:text-2xl">Chicago · Since 2010</p>
+              <h1 className="rise mt-5 max-w-[18ch] text-balance font-display text-[clamp(2.6rem,6vw,6.2rem)] uppercase leading-[0.95] text-paper [animation-delay:200ms]">
+                Healing and empowerment through <span className="text-gold">art and sports</span>
               </h1>
               <p className="rise mt-7 max-w-[53ch] text-lg leading-relaxed text-paper/80 [animation-delay:250ms] md:text-xl">
-                Noah’s Arc Foundation creates opportunities for young people and families to heal, connect, and thrive through art and sports.
+                We embrace the power of arts and sports to lift up youth and mothers impacted by violence to find peace, unity, and possibility.
               </p>
               <div className="rise mt-9 flex flex-wrap items-center gap-4 [animation-delay:300ms]">
                 <Link to="/donate" className="inline-flex min-h-14 items-center gap-3 bg-urgent px-8 font-display text-sm text-paper transition-colors hover:bg-paper hover:text-ink md:text-base">Donate Now <ArrowRight className="size-5" /></Link>
-                <Link to="/mission" className="inline-flex min-h-14 items-center gap-3 border border-paper/50 px-8 font-display text-sm transition-colors hover:border-paper hover:bg-paper hover:text-ink md:text-base">Explore Our Mission</Link>
+                <Link to="/mission" className="inline-flex min-h-14 items-center gap-3 border border-paper/50 px-8 font-display text-sm transition-colors hover:border-paper hover:bg-paper hover:text-ink md:text-base">EXPLORE OUR MISSION</Link>
               </div>
             </div>
           </div>
@@ -139,6 +139,7 @@ function Index() {
             <div className="lg:col-span-8">
               <h2 className="max-w-[21ch] text-balance font-display text-[clamp(1.9rem,4vw,3.25rem)] leading-[1.07]">Engage through art. Unite through sports. Honor the people creating change.</h2>
               <p className="mt-6 max-w-[62ch] text-lg leading-relaxed text-ink/70">Noah’s Arc Foundation offers trauma-informed expressive art workshops and sports programming that give youth and families space for personal growth, connection, and possibility.</p>
+              <Link to="/mission" className="mt-8 inline-flex items-center gap-3 border-b-2 border-ink pb-1 font-display text-sm">EXPLORE OUR MISSION <ArrowRight className="size-4" /></Link>
             </div>
           </div>
         </section>
@@ -159,7 +160,7 @@ function Index() {
                     <span className="mt-6 inline-flex items-center gap-2 font-semibold text-gold">Discover the program <span aria-hidden="true">→</span></span>
                   </div>
                   <div className={`md:col-span-5 ${program.imageFirst ? "md:order-1" : ""}`}>
-                    <img src={program.image} alt={program.alt} width={1200} height={912} loading="lazy" className="aspect-[4/3] w-full object-cover grayscale-[18%] transition duration-500 group-hover:grayscale-0" />
+                    <img src={program.image} alt={program.alt} width={1800} height={1200} loading="lazy" className="aspect-[4/3] w-full object-cover grayscale-[18%] transition duration-500 group-hover:grayscale-0" />
                   </div>
                 </Link>
               ))}
