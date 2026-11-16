@@ -78,7 +78,7 @@ function Index() {
           <img
             src={heroAsset.url}
             alt="Young women sharing a joyful moment on a basketball court"
-            width={1920}
+            width={1800}
             height={1088}
             fetchPriority="high"
             className="absolute inset-0 h-full w-full object-cover object-center grayscale-[22%]"
