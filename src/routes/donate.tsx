@@ -21,20 +21,31 @@ export const Route = createFileRoute("/donate")({
 function DonatePage() {
   return (
     <PageShell>
-      <section className="grid min-h-[calc(100vh-4rem)] lg:grid-cols-2">
-        <div className="flex items-center bg-urgent px-5 py-16 text-paper lg:px-14">
-          <div className="max-w-2xl">
-            <p className="font-display text-xs uppercase text-paper/70">Give with purpose</p>
-            <h1 className="mt-5 text-balance font-display text-[clamp(3.3rem,8vw,7rem)] leading-[0.92]">Build the next chapter.</h1>
-            <p className="mt-7 max-w-[50ch] text-lg leading-relaxed text-paper/85 md:text-xl">
-              Your gift helps Noah’s Arc Foundation create expressive arts workshops, youth sports opportunities, and community-centered spaces where young people and families can heal, connect, and thrive.
-            </p>
-            <Button asChild className="mt-9 h-14 rounded-none bg-paper px-8 font-display text-base text-urgent shadow-none hover:bg-ink hover:text-paper">
-              <a href={donateUrl}>Continue to secure donation</a>
-            </Button>
-          </div>
+      <section className="relative isolate overflow-hidden bg-ink text-paper">
+        <img src={donateImage} alt="Young people and mentors creating art together" width={1600} height={1008} className="absolute inset-0 -z-10 h-full w-full object-cover opacity-45" />
+        <div className="mx-auto max-w-[1440px] px-5 py-20 lg:px-10 lg:py-28">
+          <p className="font-display text-xs uppercase text-gold md:text-sm">Give with purpose</p>
+          <h1 className="mt-5 max-w-[12ch] text-balance font-display text-[clamp(3rem,7vw,6.5rem)] leading-[0.92]">Build the next chapter.</h1>
         </div>
-        <img src={donateImage} alt="Young people and mentors creating art together" width={1600} height={1008} className="h-full min-h-[460px] w-full object-cover" />
+      </section>
+      <section className="mx-auto grid max-w-[1440px] gap-10 px-5 py-16 lg:grid-cols-12 lg:gap-14 lg:px-10 lg:py-24">
+        <div className="lg:col-span-6">
+          <p className="section-label">Where your gift goes</p>
+          <p className="mt-6 max-w-[52ch] text-lg leading-relaxed text-ink/75 md:text-xl">
+            Your gift helps Noah’s Arc Foundation create expressive arts workshops, youth sports opportunities, and community-centered spaces where young people and families can heal, connect, and thrive.
+          </p>
+          <ul className="mt-8 divide-y divide-ink/15 border-y border-ink/15">
+            {["Expressive arts", "Youth sports", "Community healing"].map((t, i) => <li key={t} className="flex gap-5 py-4 font-display text-lg"><span className="text-urgent">0{i + 1}</span>{t}</li>)}
+          </ul>
+        </div>
+        {/* Reserved for the Bloomerang donation form. Replace the button below with the embed once access is provided. */}
+        <div id="donation-form" className="border-2 border-ink bg-paper p-7 lg:col-span-6 lg:p-10">
+          <h2 className="font-display text-3xl leading-tight">Make a gift</h2>
+          <p className="mt-4 text-lg leading-relaxed text-ink/70">Donations are processed securely through the foundation’s donation page.</p>
+          <Button asChild className="mt-8 h-14 w-full rounded-none bg-urgent px-8 font-display text-base text-paper shadow-none hover:bg-ink sm:w-auto">
+            <a href={donateUrl}>Continue to secure donation</a>
+          </Button>
+        </div>
       </section>
     </PageShell>
   );
