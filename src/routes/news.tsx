@@ -1,16 +1,16 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowUpRight } from "lucide-react";
 
-import girlsImage from "@/assets/girls-league-story.jpg";
-import ladiesImage from "@/assets/lotta-cohort.jpg";
-import expressionImage from "@/assets/expression-art.jpg";
+import girlsAsset from "@/assets/news-girls-league.webp.asset.json";
+import ladiesAsset from "@/assets/news-ladies-art.webp.asset.json";
+import artAsset from "@/assets/news-art-table.webp.asset.json";
 import newsHero from "@/assets/news-community-hero.webp.asset.json";
 import { PageIntro, PageShell } from "@/components/site-shell";
 
 const newsItems = [
-  { title: "Mothers of gunshot victims find solace in art", type: "Block Club Chicago", image: ladiesImage, alt: "Women painting together", href: "https://blockclubchicago.org/2025/06/03/mothers-of-gunshot-victims-find-solace-in-art-classes-led-by-joakim-noahs-mom/" },
-  { title: "Art and sports workshop brings Chicago youth together", type: "Chicago Defender", image: girlsImage, alt: "Young women in a basketball huddle", href: "https://chicagodefender.com/noahs-arc-foundation-and-mothers-affected-by-gun-violence-host-art-and-sports-workshop-for-chicago-youth/" },
-  { title: "Art helps mothers cope with loved ones lost", type: "WGN", image: expressionImage, alt: "Young artists creating together", href: "https://wgntv.com/news/features/south-side-foundation-helps-mothers-cope-with-loved-ones-lost-through-art/" },
+  { title: "Mothers of gunshot victims find solace in art", type: "Block Club Chicago", image: ladiesAsset.url, alt: "Ladies of the Arc members holding up their artwork", href: "https://blockclubchicago.org/2025/06/03/mothers-of-gunshot-victims-find-solace-in-art-classes-led-by-joakim-noahs-mom/" },
+  { title: "Art and sports workshop brings Chicago youth together", type: "Chicago Defender", image: girlsAsset.url, alt: "Girls League players on the basketball court", href: "https://chicagodefender.com/noahs-arc-foundation-and-mothers-affected-by-gun-violence-host-art-and-sports-workshop-for-chicago-youth/" },
+  { title: "Art helps mothers cope with loved ones lost", type: "WGN", image: artAsset.url, alt: "Participants creating art together around a table", href: "https://wgntv.com/news/features/south-side-foundation-helps-mothers-cope-with-loved-ones-lost-through-art/" },
 ];
 
 export const Route = createFileRoute("/news")({
