@@ -4,7 +4,7 @@ import { ArrowRight } from "lucide-react";
 import expressionAsset from "@/assets/expression-cecilia-teaching.webp.asset.json";
 import foundersImage from "@/assets/founders.jpg";
 import girlsLeagueAsset from "@/assets/girls-league-team.webp.asset.json";
-import heroImage from "@/assets/noahs-arc-hero.jpg";
+import heroAsset from "@/assets/home-hero-joakim.webp.asset.json";
 import ladiesAsset from "@/assets/ladies-gathering.webp.asset.json";
 import { NewsletterPopup, SiteFooter, SiteHeader } from "@/components/site-shell";
 
@@ -76,10 +76,10 @@ function Index() {
       <main id="top">
         <section className="relative isolate min-h-[calc(100svh-5rem)] overflow-hidden bg-ink text-paper md:min-h-[760px]">
           <img
-            src={heroImage}
-            alt="Young women sharing a joyful moment on a basketball court"
-            width={1920}
-            height={1088}
+            src={heroAsset.url}
+            alt="Joakim Noah high-fiving young players during a basketball program"
+            width={1800}
+            height={1196}
             fetchPriority="high"
             className="absolute inset-0 h-full w-full object-cover object-center grayscale-[22%]"
           />

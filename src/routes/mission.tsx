@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 
-import missionImage from "@/assets/noahs-arc-hero.jpg";
+import missionAsset from "@/assets/mission-group.webp.asset.json";
 import { PageShell } from "@/components/site-shell";
 
 const values = [
@@ -34,7 +34,7 @@ function MissionPage() {
           <h1 className="mt-5 max-w-[14ch] text-balance font-display text-[clamp(3rem,8vw,7rem)] leading-[0.93]">Our Mission &amp; Values</h1>
         </div>
       </section>
-      <img src={missionImage} alt="Young people building community through basketball" width={1920} height={1088} className="h-[48vh] min-h-[360px] w-full object-cover" />
+      <img src={missionAsset.url} alt="Youth and mentors gathered together at a Noah’s Arc Foundation program" width={1800} height={1201} className="h-[48vh] min-h-[360px] w-full object-cover" />
       <section className="mx-auto grid max-w-[1440px] gap-10 px-5 py-20 lg:grid-cols-12 lg:px-10 lg:py-28">
         <p className="section-label lg:col-span-4">Our Mission</p>
         <div className="space-y-6 text-lg leading-relaxed text-ink/75 lg:col-span-8">

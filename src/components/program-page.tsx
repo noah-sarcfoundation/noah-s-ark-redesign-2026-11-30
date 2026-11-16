@@ -22,15 +22,16 @@ export function ProgramPage({
 }) {
   return (
     <PageShell>
-      <section className="grid border-b border-ink/15 lg:grid-cols-12">
-        <div className="flex items-end bg-ink px-5 py-16 text-paper lg:col-span-7 lg:min-h-[650px] lg:px-10 lg:py-20">
+      <section className="relative isolate flex min-h-[560px] items-end overflow-hidden bg-ink text-paper lg:min-h-[680px]">
+        <img src={image} alt={imageAlt} width={1800} height={1200} className="absolute inset-0 -z-10 h-full w-full object-cover" />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-t from-ink via-ink/60 to-ink/10" />
+        <div className="mx-auto w-full max-w-[1440px] px-5 py-14 lg:px-10 lg:py-20">
           <div>
             <p className="font-display text-xs uppercase text-gold md:text-sm">{eyebrow}</p>
             <h1 className="mt-5 max-w-[11ch] text-balance font-display text-[clamp(3.2rem,8vw,7rem)] leading-[0.92]">{title}</h1>
             <p className="mt-7 max-w-[54ch] text-lg leading-relaxed text-paper/75 md:text-xl">{intro}</p>
           </div>
         </div>
-        <img src={image} alt={imageAlt} width={1800} height={1200} className="h-full min-h-[440px] w-full object-cover lg:col-span-5" />
       </section>
       {children}
       <section className="bg-urgent px-5 py-16 text-paper lg:px-10 lg:py-20">
