@@ -24,7 +24,7 @@ export function SiteHeader() {
           <img src={logoDark.url} alt="Noah’s Arc Foundation" className="h-auto w-[220px] max-w-[58vw] object-contain object-left sm:w-[270px]" />
         </Link>
         <nav className="hidden items-center gap-6 text-sm font-semibold xl:flex" aria-label="Main navigation">
-          <details className="group relative"><summary className="flex cursor-pointer list-none items-center gap-1 px-2 py-2 [&::-webkit-details-marker]:hidden">About <ChevronDown className="size-4 transition-transform group-open:rotate-180" /></summary><div className="absolute left-0 top-full z-50 grid w-52 border border-ink/15 bg-paper p-2 shadow-lg"><Link to="/mission" className="px-3 py-2 hover:bg-ink/5">Our Mission</Link><Link to="/founders" className="px-3 py-2 hover:bg-ink/5">Our Founders</Link><Link to="/team" className="px-3 py-2 hover:bg-ink/5">Team</Link></div></details>
+          <details className="group relative"><summary className="flex cursor-pointer list-none items-center gap-1 px-2 py-2 [&::-webkit-details-marker]:hidden">About <ChevronDown className="size-4 transition-transform group-open:rotate-180" /></summary><div className="absolute left-0 top-full z-50 grid w-52 border border-ink/15 bg-paper p-2 shadow-lg"><Link to="/mission" className="px-3 py-2 hover:bg-ink/5">Our Mission &amp; Values</Link><Link to="/founders" className="px-3 py-2 hover:bg-ink/5">Our Founders</Link><Link to="/team" className="px-3 py-2 hover:bg-ink/5">Team</Link></div></details>
           <details className="group relative"><summary className="flex cursor-pointer list-none items-center gap-1 px-2 py-2 [&::-webkit-details-marker]:hidden">Programs <ChevronDown className="size-4 transition-transform group-open:rotate-180" /></summary><div className="absolute left-0 top-full z-50 grid w-64 border border-ink/15 bg-paper p-2 shadow-lg"><Link to="/programs" className="px-3 py-2 hover:bg-ink/5">All Programs</Link><Link to="/programs/expression" className="px-3 py-2 hover:bg-ink/5">Expression from the Inside™</Link><Link to="/programs/girls-league" className="px-3 py-2 hover:bg-ink/5">NAF Girls League</Link><Link to="/programs/ladies-of-the-arc" className="px-3 py-2 hover:bg-ink/5">Ladies of the Arc</Link><Link to="/rock-your-drop" className="px-3 py-2 hover:bg-ink/5">Rock Your Drop</Link></div></details>
           <Link to="/blog" activeProps={{ className: "text-urgent" }} className="transition-colors hover:text-urgent">Blog</Link>
           <Link to="/news" activeProps={{ className: "text-urgent" }} className="transition-colors hover:text-urgent">News</Link>
@@ -50,7 +50,7 @@ export function SiteHeader() {
       {menuOpen ? (
         <nav className="grid max-h-[calc(100vh-5rem)] overflow-y-auto border-t border-ink/10 bg-paper px-5 py-3 font-semibold xl:hidden" aria-label="Mobile navigation">
           <p className="pt-3 text-xs uppercase text-urgent">About</p>
-          <Link to="/mission" className="py-2" onClick={() => setMenuOpen(false)}>Our Mission</Link>
+          <Link to="/mission" className="py-2" onClick={() => setMenuOpen(false)}>Our Mission &amp; Values</Link>
           <Link to="/founders" className="py-2" onClick={() => setMenuOpen(false)}>Our Founders</Link>
           <Link to="/team" className="py-2" onClick={() => setMenuOpen(false)}>Team</Link>
           <p className="pt-3 text-xs uppercase text-urgent">Programs</p>
@@ -75,7 +75,7 @@ export function SiteFooter() {
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-end">
           <div>
              <img src={logoLight.url} alt="Noah’s Arc Foundation" className="h-auto w-full max-w-sm object-contain object-left" />
-            <p className="mt-2 max-w-[42ch] text-sm text-paper/60">Chicago, Illinois · Creating positive change through art and sports.</p>
+            <p className="mt-2 max-w-[42ch] font-display text-sm uppercase text-paper/70">Healing &amp; Empowerment Through Art &amp; Sports Since 2010.</p>
           </div>
           <div className="flex flex-wrap gap-x-8 gap-y-3 text-sm text-paper/70">
             <Link to="/mission" className="transition-colors hover:text-gold">Mission</Link>
