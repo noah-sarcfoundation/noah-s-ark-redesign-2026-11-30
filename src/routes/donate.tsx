@@ -28,8 +28,8 @@ function DonatePage() {
           <h1 className="mt-5 max-w-[12ch] text-balance font-display text-[clamp(3rem,7vw,6.5rem)] leading-[0.92]">Build the next chapter.</h1>
         </div>
       </section>
-      <section className="mx-auto grid max-w-[1440px] gap-10 px-5 py-16 lg:grid-cols-12 lg:gap-14 lg:px-10 lg:py-24">
-        <div className="lg:col-span-6">
+      <section className="mx-auto grid max-w-[1440px] grid-cols-1 gap-10 px-5 py-16 lg:grid-cols-12 lg:gap-14 lg:px-10 lg:py-24">
+        <div className="min-w-0 lg:col-span-6">
           <p className="section-label">Where your gift goes</p>
           <p className="mt-6 max-w-[52ch] text-lg leading-relaxed text-ink/75 md:text-xl">
             Your gift helps Noah’s Arc Foundation create expressive arts workshops, youth sports opportunities, and community-centered spaces where young people and families can heal, connect, and thrive.
