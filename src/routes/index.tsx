@@ -77,9 +77,9 @@ function Index() {
         <section className="relative isolate min-h-[calc(100svh-5rem)] overflow-hidden bg-ink text-paper md:min-h-[760px]">
           <img
             src={heroAsset.url}
-            alt="Young women sharing a joyful moment on a basketball court"
+            alt="Joakim Noah high-fiving young players during a basketball program"
             width={1800}
-            height={1088}
+            height={1196}
             fetchPriority="high"
             className="absolute inset-0 h-full w-full object-cover object-center grayscale-[22%]"
           />
