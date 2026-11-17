@@ -1,15 +1,15 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 
 import expressionAsset from "@/assets/expression-cecilia-teaching.webp.asset.json";
-import heroAsset from "@/assets/programs-group-hero.webp.asset.json";
-import foundersImage from "@/assets/founders.jpg";
+import heroAsset from "@/assets/client-programs-hero.webp.asset.json";
+import dropAsset from "@/assets/client-drop-joakim.webp.asset.json";
 import girlsAsset from "@/assets/girls-league-team.webp.asset.json";
 import ladiesAsset from "@/assets/ladies-gathering.webp.asset.json";
 import { PageIntro, PageShell } from "@/components/site-shell";
 
 const programs = [
   { to: "/programs/expression", title: "Expression from the Inside™", label: "Expressive art", image: expressionAsset.url, copy: "A trauma-informed expressive arts program nurturing self-expression, connection, and healing—helping participants explore their experiences and discover their own strengths." },
-  { to: "/rock-your-drop", title: "Rock Your Drop", label: "Positive action", image: foundersImage, copy: "A wearable pledge to help end gun violence and take responsibility for positive change." },
+  { to: "/rock-your-drop", title: "Rock Your Drop", label: "Positive action", image: dropAsset.url, copy: "A wearable pledge to help end gun violence and take responsibility for positive change." },
   { to: "/programs/ladies-of-the-arc", title: "Ladies of the Arc", label: "Community empowerment", image: ladiesAsset.url, copy: "Where loss becomes art, and grief becomes community. A healing space for those who have lost loved ones to gun violence." },
   { to: "/programs/girls-league", title: "NAF Girls League", label: "Youth sports", image: girlsAsset.url, copy: "Bringing girls together through basketball and leadership development to build confidence, discover strengths, and grow on and off the court." },
 ] as const;

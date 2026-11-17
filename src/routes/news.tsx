@@ -4,7 +4,7 @@ import { ArrowUpRight } from "lucide-react";
 import girlsAsset from "@/assets/news-girls-league.webp.asset.json";
 import ladiesAsset from "@/assets/news-ladies-art.webp.asset.json";
 import artAsset from "@/assets/news-art-table.webp.asset.json";
-import newsHero from "@/assets/news-community-hero.webp.asset.json";
+import newsHero from "@/assets/client-news-hero.webp.asset.json";
 import { PageIntro, PageShell } from "@/components/site-shell";
 
 const newsItems = [

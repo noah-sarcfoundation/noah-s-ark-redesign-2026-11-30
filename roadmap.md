@@ -4,3 +4,6 @@
 - [x] Map existing pages into the facelift navigation and route structure.
 - [x] Build complete counterparts using verified public content and available imagery.
 - [x] Verify every route, link, desktop view, and mobile view.
+- [x] Apply the new HERO Shots photos to the PDF-matched page banners and homepage Rock Your Drop feature.
+- [x] Verify the updated photos and banners on desktop and mobile.
+- [ ] Remove the One City branding from the Programs group photo — waiting for an approved clean photo.

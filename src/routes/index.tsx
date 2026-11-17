@@ -6,6 +6,9 @@ import foundersImage from "@/assets/founders.jpg";
 import girlsLeagueAsset from "@/assets/girls-league-team.webp.asset.json";
 import heroAsset from "@/assets/home-hero-joakim.webp.asset.json";
 import ladiesAsset from "@/assets/ladies-gathering.webp.asset.json";
+import dropJoakim from "@/assets/client-drop-joakim.webp.asset.json";
+import dropBoy from "@/assets/client-drop-boy.webp.asset.json";
+import { Button } from "@/components/ui/button";
 import { NewsletterPopup, SiteFooter, SiteHeader } from "@/components/site-shell";
 
 const siteUrl = "https://noahsarcfoundation.org";
@@ -164,6 +167,22 @@ function Index() {
                   </div>
                 </Link>
               ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="bg-paper">
+          <div className="mx-auto max-w-[1440px] px-5 py-20 lg:px-10 lg:py-28">
+            <p className="section-label">Rock Your Drop</p>
+            <div className="mt-5 flex flex-col justify-between gap-6 md:flex-row md:items-end">
+              <h2 className="max-w-[18ch] font-display text-4xl leading-tight md:text-5xl">Wear the Drop. Make the pledge.</h2>
+              <Button asChild className="h-14 w-fit rounded-none bg-urgent px-8 font-display text-paper shadow-none hover:bg-ink">
+                <Link to="/rock-your-drop">Rock Your Drop <ArrowRight /></Link>
+              </Button>
+            </div>
+            <div className="mt-10 grid grid-cols-2 gap-3 md:gap-6">
+              <img src={dropJoakim.url} alt="Joakim Noah wearing the Drop pendant under a bridge" width={1280} height={854} loading="lazy" className="aspect-[4/5] w-full object-cover md:aspect-[4/3]" />
+              <img src={dropBoy.url} alt="A young boy holding his Drop pendant" width={1333} height={2000} loading="lazy" className="aspect-[4/5] w-full object-cover object-top md:aspect-[4/3]" />
             </div>
           </div>
         </section>

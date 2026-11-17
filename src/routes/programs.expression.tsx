@@ -1,9 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-import teaching from "@/assets/expression-cecilia-teaching.webp.asset.json";
+import teaching from "@/assets/client-expression-hero.webp.asset.json";
 import girls from "@/assets/expression-cecilia-girls.webp.asset.json";
 import table from "@/assets/expression-table.webp.asset.json";
-import studio from "@/assets/expression-studio.webp.asset.json";
+import studio from "@/assets/client-expression-sculpting.webp.asset.json";
 import classroom from "@/assets/expression-classroom.webp.asset.json";
 import workshop from "@/assets/expression-workshop.webp.asset.json";
 import joy from "@/assets/expression-joy.webp.asset.json";
@@ -24,7 +24,7 @@ const photos = [
   { src: table.url, alt: "Youth and adults drawing together around a large table", width: 1800, height: 1200 },
   { src: family.url, alt: "A mother helping her young child paint", width: 1200, height: 1800 },
   { src: drawing.url, alt: "A young person drawing with oil pastels", width: 1350, height: 1800 },
-  { src: studio.url, alt: "Cecilia Rodhe watching a smiling boy work on his art project", width: 1201, height: 1800 },
+  { src: studio.url, alt: "Cecilia Rodhe smiling beside a participant creating a clay sculpture", width: 2000, height: 1328 },
   { src: sculpting2.url, alt: "Teens in matching shirts sculpting clay at a workshop", width: 1800, height: 1196 },
   { src: workshop.url, alt: "Young people at work during an art session in a bright room", width: 1201, height: 1800 },
   { src: girls.url, alt: "Cecilia Rodhe smiling with three young girls", width: 1800, height: 1200 },

@@ -1,9 +1,12 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 
-import team from "@/assets/girls-league-team.webp.asset.json";
+import team from "@/assets/client-girls-group.webp.asset.json";
 import drills from "@/assets/girls-league-drills.webp.asset.json";
 import defense from "@/assets/girls-league-defense.webp.asset.json";
 import warmup from "@/assets/girls-league-warmup.webp.asset.json";
+import huddle from "@/assets/client-girls-huddle.webp.asset.json";
+import joakim from "@/assets/client-girls-joakim.webp.asset.json";
+import clientDrills from "@/assets/client-girls-drills.webp.asset.json";
 import { PhotoCarousel } from "@/components/photo-carousel";
 import { ProgramPage, StorySection } from "@/components/program-page";
 
@@ -14,6 +17,9 @@ const sections = [
 ];
 
 const photos = [
+  { src: huddle.url, alt: "Girls League players joining hands in a team huddle", width: 2000, height: 1294 },
+  { src: joakim.url, alt: "Joakim Noah with Girls League players and coaches in black shirts", width: 2000, height: 1294 },
+  { src: clientDrills.url, alt: "Girls League players practicing floor drills on the Farragut court", width: 1755, height: 1755 },
   { src: team.url, alt: "Girls League players and coaches gathered on the court in blue shirts", width: 1800, height: 1350 },
   { src: drills.url, alt: "Players in blue shirts running a defensive drill across the gym", width: 1800, height: 1350 },
   { src: warmup.url, alt: "Girls League players warming up together on the basketball court", width: 1755, height: 1755 },
@@ -24,7 +30,7 @@ export const Route = createFileRoute("/programs/girls-league")({ head: () => ({ 
 
 function Page() {
   return (
-    <ProgramPage eyebrow="Youth sports" title="NAF Girls League" intro="Bringing girls together through basketball and leadership development to build confidence, discover strengths, and grow on and off the court." image={team.url} imageAlt="Girls League players and coaches gathered on the court">
+    <ProgramPage eyebrow="Youth sports" title="NAF Girls League" intro="Bringing girls together through basketball and leadership development to build confidence, discover strengths, and grow on and off the court." image={huddle.url} imageAlt="Girls League players joining hands in a team huddle">
       <StorySection label="The league" title="Her game. Her voice. Her squad.">
         <p>Girls League is where girls ages 11–18 hit the court, find their strength, and build friendships that last.</p>
         <p>Through basketball, leadership workshops and a group of women coaches and mentors in their corner, girls take risks, speak up, and grow, on the court and beyond it.</p>

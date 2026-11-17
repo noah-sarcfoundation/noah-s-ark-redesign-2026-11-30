@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-import donateAsset from "@/assets/donate-kids-jumping.webp.asset.json";
+import donateAsset from "@/assets/client-donate-hero.webp.asset.json";
 import { Button } from "@/components/ui/button";
 import { PageShell } from "@/components/site-shell";
 
@@ -22,7 +22,7 @@ function DonatePage() {
   return (
     <PageShell>
       <section className="relative isolate overflow-hidden bg-ink text-paper">
-        <img src={donateAsset.url} alt="Young players jumping during a basketball drill" width={1800} height={1201} className="absolute inset-0 -z-10 h-full w-full object-cover opacity-45" />
+        <img src={donateAsset.url} alt="Young athletes running basketball drills together in a gym" width={2000} height={1294} className="absolute inset-0 -z-10 h-full w-full object-cover opacity-45" />
         <div className="mx-auto max-w-[1440px] px-5 py-20 lg:px-10 lg:py-28">
           <p className="font-display text-xs uppercase text-gold md:text-sm">Give with purpose</p>
           <h1 className="mt-5 max-w-[12ch] text-balance font-display text-[clamp(3rem,7vw,6.5rem)] leading-[0.92]">Build the next chapter.</h1>

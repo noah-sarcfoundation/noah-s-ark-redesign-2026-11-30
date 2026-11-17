@@ -10,3 +10,4 @@
 <!-- LOVABLE:END -->
 
 - Preserve the Community Bold design system: editorial red/ink/paper/gold, Archivo Black headings, Hind body, documentary imagery, and full-width campaign layouts because these are the approved brand direction.
+- Store uploaded site photography as optimized WebP CDN asset pointers; keep alternative program photos in the existing galleries so approved options remain visible without duplicating page banners.

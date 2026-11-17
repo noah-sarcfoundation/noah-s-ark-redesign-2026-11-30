@@ -2,7 +2,7 @@ import { useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import { Mail, MapPin } from "lucide-react";
 
-import contactAsset from "@/assets/contact-huddle-hero.webp.asset.json";
+import contactAsset from "@/assets/client-contact-hero.webp.asset.json";
 import { Button } from "@/components/ui/button";
 import { PageShell } from "@/components/site-shell";
 
@@ -64,7 +64,7 @@ function ContactPage() {
           </Button>
         </div>
         <div className="lg:col-span-7">
-          <img src={contactAsset.url} alt="Joakim Noah and young players huddled together in a gym" width={1201} height={1800} className="h-full min-h-[520px] w-full object-cover" />
+          <img src={contactAsset.url} alt="Joakim Noah speaking with young basketball players in white jerseys" width={2000} height={1294} className="h-full min-h-[520px] w-full object-cover" />
         </div>
       </section>
 
