@@ -6,4 +6,5 @@
 - [x] Verify every route, link, desktop view, and mobile view.
 - [x] Apply the new HERO Shots photos to the PDF-matched page banners and homepage Rock Your Drop feature.
 - [x] Verify the updated photos and banners on desktop and mobile.
+- [x] Replace the Programs overview Expression and Girls League row photos with the PDF's option A selections.
 - [ ] Remove the One City branding from the Programs group photo — waiting for an approved clean photo.
