@@ -100,7 +100,7 @@ function Index() {
                 We embrace the power of arts and sports to lift up youth and mothers impacted by violence to find peace, unity, and possibility.
               </p>
               <div className="rise mt-9 flex flex-wrap items-center gap-4 [animation-delay:300ms]">
-                <Button asChild className="h-14 rounded-none bg-urgent px-8 font-display text-sm text-paper shadow-none hover:bg-paper hover:text-ink md:text-base"><a href={donationUrl}>Donate Now <ArrowRight className="size-5" /></a></Button>
+                <Button asChild className="h-14 rounded-none bg-urgent px-8 font-display text-sm text-paper shadow-none hover:bg-paper hover:text-ink md:text-base"><a href={donationUrl} target="_blank" rel="noopener noreferrer">Donate Now <ArrowRight className="size-5" /></a></Button>
                 <Link to="/mission" className="inline-flex min-h-14 items-center gap-3 border border-paper/50 px-8 font-display text-sm transition-colors hover:border-paper hover:bg-paper hover:text-ink md:text-base">EXPLORE OUR MISSION</Link>
               </div>
             </div>
@@ -223,7 +223,7 @@ function Index() {
             <h2 className="text-balance font-display text-[clamp(2.7rem,7vw,6rem)] leading-[0.95]">Be an Agent of<br />Positive Change.</h2>
             <p className="mx-auto mt-6 max-w-[52ch] text-lg leading-relaxed text-paper/80">Help create more opportunities for young people and families to heal, connect, and thrive through art and sports.</p>
             <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
-              <Button asChild className="h-14 rounded-none bg-paper px-9 font-display text-base text-urgent shadow-none hover:bg-ink hover:text-paper md:text-lg"><a href={donationUrl}>Donate Today</a></Button>
+              <Button asChild className="h-14 rounded-none bg-paper px-9 font-display text-base text-urgent shadow-none hover:bg-ink hover:text-paper md:text-lg"><a href={donationUrl} target="_blank" rel="noopener noreferrer">Donate Today</a></Button>
               <Link to="/contact" className="border-2 border-paper px-9 py-3.5 font-display text-base transition-colors hover:bg-paper hover:text-urgent md:text-lg">Get Involved</Link>
             </div>
           </div>

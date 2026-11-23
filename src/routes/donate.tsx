@@ -41,7 +41,7 @@ function DonatePage() {
           <h2 className="font-display text-3xl leading-tight">Make a gift</h2>
           <p className="mt-4 text-lg leading-relaxed text-ink/70">Make your gift through Noah’s Arc Foundation’s secure Qgiv donation form.</p>
           <Button asChild className="mt-8 h-14 w-full rounded-none bg-urgent px-8 font-display text-base text-paper shadow-none hover:bg-ink sm:w-auto">
-            <a href={donationUrl}>Continue to secure donation</a>
+            <a href={donationUrl} target="_blank" rel="noopener noreferrer">Continue to secure donation</a>
           </Button>
         </div>
       </section>

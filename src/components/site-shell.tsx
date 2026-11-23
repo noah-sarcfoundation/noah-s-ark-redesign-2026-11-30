@@ -33,7 +33,7 @@ export function SiteHeader() {
         </nav>
         <div className="flex items-center gap-2">
           <Button asChild className="h-10 rounded-none bg-urgent px-5 font-display text-xs text-paper shadow-none hover:bg-ink md:text-sm">
-            <a href={donationUrl}>DONATE</a>
+            <a href={donationUrl} target="_blank" rel="noopener noreferrer">DONATE</a>
           </Button>
           <Button
             type="button"
@@ -83,7 +83,7 @@ export function SiteFooter() {
             <Link to="/programs" className="transition-colors hover:text-gold">Programs</Link>
             <Link to="/blog" className="transition-colors hover:text-gold">Blog</Link>
             <Link to="/news" className="transition-colors hover:text-gold">News</Link>
-            <a href={donationUrl} className="transition-colors hover:text-gold">Donate</a>
+            <a href={donationUrl} target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-gold">Donate</a>
             <Link to="/contact" className="transition-colors hover:text-gold">Contact</Link>
           </div>
         </div>
@@ -130,7 +130,7 @@ export function NewsletterPopup() {
               <a href="mailto:contactus@noahsarcfoundation.org?subject=Join%20the%20NAF%20email%20list"><Mail /> Join the list</a>
             </Button>
             <Button asChild variant="outline" className="h-12 rounded-none border-2 border-ink bg-transparent px-6 font-display shadow-none hover:bg-paper">
-              <a href={donationUrl} onClick={dismiss}>Donate now</a>
+              <a href={donationUrl} target="_blank" rel="noopener noreferrer" onClick={dismiss}>Donate now</a>
             </Button>
           </div>
         </div>

@@ -45,7 +45,7 @@ function Page() {
           </div>
           <div className="mt-10 flex flex-wrap gap-4">
             <Link to="/contact" className="inline-flex min-h-14 items-center bg-ink px-8 font-display text-paper transition-colors hover:bg-urgent">Join the League</Link>
-            <Button asChild variant="outline" className="h-14 rounded-none border-2 border-ink bg-transparent px-8 font-display shadow-none hover:bg-ink hover:text-paper"><a href={donationUrl}>Support a Player</a></Button>
+            <Button asChild variant="outline" className="h-14 rounded-none border-2 border-ink bg-transparent px-8 font-display shadow-none hover:bg-ink hover:text-paper"><a href={donationUrl} target="_blank" rel="noopener noreferrer">Support a Player</a></Button>
           </div>
         </div>
       </section>
