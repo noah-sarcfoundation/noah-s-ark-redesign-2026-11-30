@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 
 import expressionAsset from "@/assets/expression-cecilia-teaching.webp.asset.json";
-import foundersImage from "@/assets/founders.jpg";
+import foundersImage from "@/assets/updated-home-founders.webp.asset.json";
 import girlsLeagueAsset from "@/assets/girls-league-team.webp.asset.json";
 import heroAsset from "@/assets/home-hero-joakim.webp.asset.json";
 import ladiesAsset from "@/assets/ladies-gathering.webp.asset.json";
@@ -212,7 +212,7 @@ function Index() {
               <Link to="/founders" className="mt-8 inline-flex border-2 border-ink px-7 py-3 font-display text-sm transition-colors hover:bg-ink hover:text-paper">Our Story</Link>
             </div>
             <div className="lg:col-span-5">
-              <img src={foundersImage} alt="Portrait representing Noah’s Arc Foundation’s founders in a community art space" width={1024} height={1024} loading="lazy" className="aspect-square w-full object-cover" />
+              <img src={foundersImage.url} alt="Cecilia Rodhe and Joakim Noah together outdoors" width={1294} height={2000} loading="lazy" className="aspect-[4/5] w-full object-cover object-top" />
             </div>
           </div>
         </section>

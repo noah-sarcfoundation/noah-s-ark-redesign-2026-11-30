@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] Apply the placement-named November 23 photos to page banners, founder portraits, and program galleries; verify desktop and phone.
+- [ ] Place Joakim-Homepage2 — waiting for confirmation of its homepage placement.
+
 - [x] Connect donation actions and the Donate page to the new Qgiv form and verify navigation.
 
 - [x] Inventory all public pages on the existing Noah’s Arc Foundation website.
@@ -9,6 +12,6 @@
 - [x] Apply the new HERO Shots photos to the PDF-matched page banners and homepage Rock Your Drop feature.
 - [x] Verify the updated photos and banners on desktop and mobile.
 - [x] Replace the Programs overview Expression and Girls League row photos with the PDF's option A selections.
-- [ ] Remove the One City branding from the Programs group photo — waiting for an approved clean photo.
+- [x] Replace the Programs banner with the newly supplied OurPrograms photo, without the former One City branding.
 - [x] Add the supplied staff portraits and biographies to Team while retaining the board members; verify desktop and phone.
 - [ ] Add Nortasha’s biography — waiting for the client’s copy.

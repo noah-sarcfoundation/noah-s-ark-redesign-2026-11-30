@@ -4,12 +4,12 @@ import teaching from "@/assets/client-expression-hero.webp.asset.json";
 import girls from "@/assets/expression-cecilia-girls.webp.asset.json";
 import table from "@/assets/expression-table.webp.asset.json";
 import studio from "@/assets/client-expression-sculpting.webp.asset.json";
-import classroom from "@/assets/expression-classroom.webp.asset.json";
-import workshop from "@/assets/expression-workshop.webp.asset.json";
-import joy from "@/assets/expression-joy.webp.asset.json";
+import classroom from "@/assets/updated-expression-1.webp.asset.json";
+import workshop from "@/assets/updated-expression-3.webp.asset.json";
+import joy from "@/assets/updated-expression-2.webp.asset.json";
 import mentor from "@/assets/expression-mentor.webp.asset.json";
 import drawing from "@/assets/expression-drawing.webp.asset.json";
-import family from "@/assets/expression-family.webp.asset.json";
+import family from "@/assets/updated-expression-4.webp.asset.json";
 import sculpting from "@/assets/expression-sculpting.webp.asset.json";
 import sculpting2 from "@/assets/expression-sculpting-2.webp.asset.json";
 import { PhotoCarousel } from "@/components/photo-carousel";
@@ -17,16 +17,16 @@ import { ProgramPage, StorySection } from "@/components/program-page";
 
 const photos = [
   { src: teaching.url, alt: "Cecilia Rodhe leading young women in an art workshop around a table", width: 1800, height: 1200 },
-  { src: classroom.url, alt: "Cecilia Rodhe walking among children working at classroom art tables", width: 1800, height: 1201 },
-  { src: joy.url, alt: "A smiling girl holding up a heart-shaped paper cutout", width: 1201, height: 1800 },
+  { src: classroom.url, alt: "Cecilia Rodhe guiding children at classroom art tables", width: 2000, height: 1308 },
+  { src: joy.url, alt: "A young participant wearing yellow glasses during an art workshop", width: 1294, height: 2000 },
   { src: sculpting.url, alt: "Joakim Noah with young people shaping sculptures at a long table", width: 1800, height: 1196 },
   { src: mentor.url, alt: "An instructor kneeling beside a young boy to help with his artwork", width: 1201, height: 1800 },
   { src: table.url, alt: "Youth and adults drawing together around a large table", width: 1800, height: 1200 },
-  { src: family.url, alt: "A mother helping her young child paint", width: 1200, height: 1800 },
+  { src: family.url, alt: "An adult helping a young child with an art project", width: 1294, height: 2000 },
   { src: drawing.url, alt: "A young person drawing with oil pastels", width: 1350, height: 1800 },
   { src: studio.url, alt: "Cecilia Rodhe smiling beside a participant creating a clay sculpture", width: 2000, height: 1328 },
   { src: sculpting2.url, alt: "Teens in matching shirts sculpting clay at a workshop", width: 1800, height: 1196 },
-  { src: workshop.url, alt: "Young people at work during an art session in a bright room", width: 1201, height: 1800 },
+  { src: workshop.url, alt: "Young participants creating together in a classroom workshop", width: 1294, height: 2000 },
   { src: girls.url, alt: "Cecilia Rodhe smiling with three young girls", width: 1800, height: 1200 },
 ];
 

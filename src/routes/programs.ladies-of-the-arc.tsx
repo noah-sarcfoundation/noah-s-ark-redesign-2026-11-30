@@ -1,18 +1,18 @@
 import { createFileRoute } from "@tanstack/react-router";
 
 import gathering from "@/assets/ladies-gathering.webp.asset.json";
-import embrace from "@/assets/ladies-embrace.webp.asset.json";
-import creating from "@/assets/ladies-creating.webp.asset.json";
+import embrace from "@/assets/updated-ladies-embrace.webp.asset.json";
+import creating from "@/assets/updated-ladies-creating.webp.asset.json";
 import circle from "@/assets/ladies-circle.webp.asset.json";
-import empowering from "@/assets/ladies-empowering.webp.asset.json";
+import empowering from "@/assets/updated-team-hero.webp.asset.json";
 import { PhotoCarousel } from "@/components/photo-carousel";
 import { ProgramPage, StorySection } from "@/components/program-page";
 
 const photos = [
   { src: gathering.url, alt: "Ladies of the Arc members holding up their artwork together", width: 1800, height: 1165 },
-  { src: embrace.url, alt: "Two women in yellow shirts embracing while holding a hand-drawn card", width: 1800, height: 1237 },
-  { src: creating.url, alt: "Women in yellow shirts preparing a canvas together", width: 960, height: 648 },
-  { src: empowering.url, alt: "Women in matching yellow shirts standing in front of an Empowering mural", width: 1800, height: 1201 },
+  { src: embrace.url, alt: "Cecilia Rodhe embracing a Ladies of the Arc participant holding her artwork", width: 2000, height: 1308 },
+  { src: creating.url, alt: "Cecilia Rodhe supporting a Ladies of the Arc participant at a canvas", width: 2000, height: 1308 },
+  { src: empowering.url, alt: "Women in matching yellow shirts standing in front of an Empowering mural", width: 2000, height: 1308 },
   { src: circle.url, alt: "A group of mothers seated together showing their art pieces", width: 1800, height: 1350 },
 ];
 

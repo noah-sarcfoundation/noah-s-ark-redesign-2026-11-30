@@ -7,6 +7,8 @@ import warmup from "@/assets/girls-league-warmup.webp.asset.json";
 import huddle from "@/assets/client-girls-huddle.webp.asset.json";
 import joakim from "@/assets/client-girls-joakim.webp.asset.json";
 import clientDrills from "@/assets/client-girls-drills.webp.asset.json";
+import newWorkshop from "@/assets/updated-girls-workshop.webp.asset.json";
+import newGroup from "@/assets/updated-girls-group.webp.asset.json";
 import { PhotoCarousel } from "@/components/photo-carousel";
 import { ProgramPage, StorySection } from "@/components/program-page";
 import { Button } from "@/components/ui/button";
@@ -19,6 +21,8 @@ const sections = [
 ];
 
 const photos = [
+  { src: newWorkshop.url, alt: "Joakim Noah joining Girls League participants for a classroom activity", width: 1500, height: 2000 },
+  { src: newGroup.url, alt: "Girls League participants and mentors gathered together in the gym", width: 2000, height: 1262 },
   { src: huddle.url, alt: "Girls League players joining hands in a team huddle", width: 2000, height: 1294 },
   { src: joakim.url, alt: "Joakim Noah with Girls League players and coaches in black shirts", width: 2000, height: 1294 },
   { src: clientDrills.url, alt: "Girls League players practicing floor drills on the Farragut court", width: 1755, height: 1755 },

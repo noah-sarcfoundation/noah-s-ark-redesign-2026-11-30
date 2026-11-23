@@ -10,7 +10,7 @@ import clinton from "@/assets/clinton-boyd.asset.json";
 import heather from "@/assets/heather-morris.asset.json";
 import joe from "@/assets/joe-montgomery.asset.json";
 import yolam from "@/assets/yolam-anderson-golhor.asset.json";
-import teamHero from "@/assets/team-community-hero.webp.asset.json";
+import teamHero from "@/assets/updated-team-hero.webp.asset.json";
 import kelly from "@/assets/kelly-powers.webp.asset.json";
 import yelena from "@/assets/yelena-noah.webp.asset.json";
 import michael from "@/assets/michael-rangel.webp.asset.json";
@@ -52,7 +52,7 @@ export const Route = createFileRoute("/team")({
 function TeamPage() {
   return (
     <PageShell>
-      <PageIntro label="About / Team" title="Champions of the mission." copy="Our staff and board bring leadership, advocacy, and experience to Noah’s Arc Foundation’s work." image={teamHero.url} imageAlt="Noah’s Arc Foundation team members and partners at a community event" />
+      <PageIntro label="About / Team" title="Champions of the mission." copy="Our staff and board bring leadership, advocacy, and experience to Noah’s Arc Foundation’s work." image={teamHero.url} imageAlt="Ladies of the Arc members in yellow shirts in front of an Empowering mural" />
       <section aria-labelledby="staff-heading" className="mx-auto max-w-[1440px] px-5 py-16 lg:px-10 lg:py-24">
         <h2 id="staff-heading" className="mb-10 font-display text-3xl sm:text-4xl">Our Team</h2>
         <div className="grid gap-x-10 gap-y-14 md:grid-cols-2 lg:grid-cols-3">

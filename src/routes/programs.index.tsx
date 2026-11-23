@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 
 import expressionAsset from "@/assets/client-expression-hero.webp.asset.json";
-import heroAsset from "@/assets/client-programs-hero.webp.asset.json";
+import heroAsset from "@/assets/updated-programs-hero.webp.asset.json";
 import dropAsset from "@/assets/client-drop-joakim.webp.asset.json";
 import girlsAsset from "@/assets/client-girls-huddle.webp.asset.json";
 import ladiesAsset from "@/assets/ladies-gathering.webp.asset.json";
