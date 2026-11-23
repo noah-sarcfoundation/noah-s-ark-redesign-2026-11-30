@@ -10,3 +10,5 @@
 - [x] Verify the updated photos and banners on desktop and mobile.
 - [x] Replace the Programs overview Expression and Girls League row photos with the PDF's option A selections.
 - [ ] Remove the One City branding from the Programs group photo — waiting for an approved clean photo.
+- [x] Add the supplied staff portraits and biographies to Team while retaining the board members; verify desktop and phone.
+- [ ] Add Nortasha’s biography — waiting for the client’s copy.
