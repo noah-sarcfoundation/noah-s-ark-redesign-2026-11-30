@@ -1,7 +1,7 @@
 # Roadmap
 
 - [x] Apply the placement-named November 23 photos to page banners, founder portraits, and program galleries; verify desktop and phone.
-- [ ] Place Joakim-Homepage2 — waiting for confirmation of its homepage placement.
+- [x] Place Joakim-Homepage2 beside the homepage founders photo, keeping the opening photo unchanged.
 
 - [x] Connect donation actions and the Donate page to the new Qgiv form and verify navigation.
 

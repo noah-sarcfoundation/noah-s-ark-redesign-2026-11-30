@@ -3,6 +3,7 @@ import { ArrowRight } from "lucide-react";
 
 import expressionAsset from "@/assets/expression-cecilia-teaching.webp.asset.json";
 import foundersImage from "@/assets/updated-home-founders.webp.asset.json";
+import joakimPortrait from "@/assets/updated-home-joakim.webp.asset.json";
 import girlsLeagueAsset from "@/assets/girls-league-team.webp.asset.json";
 import heroAsset from "@/assets/home-hero-joakim.webp.asset.json";
 import ladiesAsset from "@/assets/ladies-gathering.webp.asset.json";
@@ -211,8 +212,9 @@ function Index() {
               </p>
               <Link to="/founders" className="mt-8 inline-flex border-2 border-ink px-7 py-3 font-display text-sm transition-colors hover:bg-ink hover:text-paper">Our Story</Link>
             </div>
-            <div className="lg:col-span-5">
-              <img src={foundersImage.url} alt="Cecilia Rodhe and Joakim Noah together outdoors" width={1294} height={2000} loading="lazy" className="aspect-[4/5] w-full object-cover object-top" />
+            <div className="grid grid-cols-2 gap-3 lg:col-span-5">
+              <img src={foundersImage.url} alt="Cecilia Rodhe and Joakim Noah together outdoors" width={1294} height={2000} loading="lazy" className="aspect-[1294/2000] w-full object-cover object-top" />
+              <img src={joakimPortrait.url} alt="Joakim Noah holding a basketball" width={1294} height={2000} loading="lazy" className="aspect-[1294/2000] w-full object-cover" />
             </div>
           </div>
         </section>
