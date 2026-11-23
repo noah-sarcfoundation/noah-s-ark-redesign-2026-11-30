@@ -3,8 +3,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import donateAsset from "@/assets/client-donate-hero.webp.asset.json";
 import { Button } from "@/components/ui/button";
 import { PageShell } from "@/components/site-shell";
-
-const donateUrl = "https://noahsarcfoundation.org/donate";
+import { donationUrl } from "@/lib/donation";
 
 export const Route = createFileRoute("/donate")({
   head: () => ({ meta: [
@@ -38,12 +37,11 @@ function DonatePage() {
             {["Expressive arts", "Youth sports", "Community healing"].map((t, i) => <li key={t} className="flex gap-5 py-4 font-display text-lg"><span className="text-urgent">0{i + 1}</span>{t}</li>)}
           </ul>
         </div>
-        {/* Reserved for the Bloomerang donation form. Replace the button below with the embed once access is provided. */}
         <div id="donation-form" className="border-2 border-ink bg-paper p-7 lg:col-span-6 lg:p-10">
           <h2 className="font-display text-3xl leading-tight">Make a gift</h2>
-          <p className="mt-4 text-lg leading-relaxed text-ink/70">Donations are processed securely through the foundation’s donation page.</p>
+          <p className="mt-4 text-lg leading-relaxed text-ink/70">Make your gift through Noah’s Arc Foundation’s secure Qgiv donation form.</p>
           <Button asChild className="mt-8 h-14 w-full rounded-none bg-urgent px-8 font-display text-base text-paper shadow-none hover:bg-ink sm:w-auto">
-            <a href={donateUrl}>Continue to secure donation</a>
+            <a href={donationUrl}>Continue to secure donation</a>
           </Button>
         </div>
       </section>

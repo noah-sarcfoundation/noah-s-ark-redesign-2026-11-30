@@ -1,0 +1,1 @@
+export const donationUrl = "https://secure.qgiv.com/for/noahsarcfoundation/";

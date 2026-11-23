@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Connect donation actions and the Donate page to the new Qgiv form and verify navigation.
+
 - [x] Inventory all public pages on the existing Noah’s Arc Foundation website.
 - [x] Map existing pages into the facelift navigation and route structure.
 - [x] Build complete counterparts using verified public content and available imagery.

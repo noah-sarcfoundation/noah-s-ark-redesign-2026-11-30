@@ -9,6 +9,8 @@ import joakim from "@/assets/client-girls-joakim.webp.asset.json";
 import clientDrills from "@/assets/client-girls-drills.webp.asset.json";
 import { PhotoCarousel } from "@/components/photo-carousel";
 import { ProgramPage, StorySection } from "@/components/program-page";
+import { Button } from "@/components/ui/button";
+import { donationUrl } from "@/lib/donation";
 
 const sections = [
   { title: "Game on", copy: "Brand new to basketball or ready to level up? There’s a spot for you. Our women coaches build skills, confidence, and teamwork through drills, scrimmages and real games, and every player gets better together." },
@@ -43,7 +45,7 @@ function Page() {
           </div>
           <div className="mt-10 flex flex-wrap gap-4">
             <Link to="/contact" className="inline-flex min-h-14 items-center bg-ink px-8 font-display text-paper transition-colors hover:bg-urgent">Join the League</Link>
-            <Link to="/donate" className="inline-flex min-h-14 items-center border-2 border-ink px-8 font-display transition-colors hover:bg-ink hover:text-paper">Support a Player</Link>
+            <Button asChild variant="outline" className="h-14 rounded-none border-2 border-ink bg-transparent px-8 font-display shadow-none hover:bg-ink hover:text-paper"><a href={donationUrl}>Support a Player</a></Button>
           </div>
         </div>
       </section>
