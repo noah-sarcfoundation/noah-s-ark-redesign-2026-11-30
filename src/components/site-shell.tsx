@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
-import { ChevronDown, Mail, Menu, X } from "lucide-react";
-import { useEffect, useState, type ReactNode } from "react";
+import { ChevronDown, Menu, X } from "lucide-react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 
 import { Button } from "@/components/ui/button";
 import { donationUrl } from "@/lib/donation";
@@ -104,6 +104,20 @@ export function NewsletterPopup() {
     return () => window.clearTimeout(timer);
   }, []);
 
+  const formRef = useRef<HTMLDivElement | null>(null);
+  useEffect(() => {
+    if (!open) return;
+    const t = window.setTimeout(() => {
+      const el = formRef.current;
+      if (!el || el.querySelector("script")) return;
+      const script = document.createElement("script");
+      script.src = "https://s3-us-west-2.amazonaws.com/bloomerang-public-cdn/noahsarcfoundation/.widget-js/28672.js";
+      script.type = "text/javascript";
+      el.appendChild(script);
+    }, 50);
+    return () => window.clearTimeout(t);
+  }, [open]);
+
   function dismiss() {
     window.sessionStorage.setItem("naf-newsletter-dismissed", "true");
     setOpen(false);
@@ -125,10 +139,8 @@ export function NewsletterPopup() {
               Join the Noah’s Arc Foundation email list for program updates, impact stories, and ways to take action.
             </DialogDescription>
           </div>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <Button asChild className="h-12 rounded-none bg-ink px-6 font-display text-paper shadow-none hover:bg-urgent">
-              <a href="mailto:contactus@noahsarcfoundation.org?subject=Join%20the%20NAF%20email%20list"><Mail /> Join the list</a>
-            </Button>
+          <div ref={formRef} className="bloomerang-signup mt-6" />
+          <div className="mt-4 flex flex-wrap gap-3">
             <Button asChild variant="outline" className="h-12 rounded-none border-2 border-ink bg-transparent px-6 font-display shadow-none hover:bg-paper">
               <a href={donationUrl} target="_blank" rel="noopener noreferrer" onClick={dismiss}>Donate now</a>
             </Button>
