@@ -7,7 +7,7 @@ import girlsLeagueAsset from "@/assets/girls-league-team.webp.asset.json";
 import heroAsset from "@/assets/home-hero-joakim.webp.asset.json";
 import ladiesAsset from "@/assets/ladies-gathering.webp.asset.json";
 import dropJoakim from "@/assets/client-drop-joakim.webp.asset.json";
-import dropBoy from "@/assets/client-drop-boy.webp.asset.json";
+import dropBoy from "@/assets/drop-boy-crop.webp.asset.json";
 import { Button } from "@/components/ui/button";
 import { donationUrl } from "@/lib/donation";
 import { NewsletterPopup, SiteFooter, SiteHeader } from "@/components/site-shell";
@@ -183,7 +183,7 @@ function Index() {
             </div>
             <div className="mt-10 grid grid-cols-2 items-start gap-3 md:gap-6">
               <img src={dropJoakim.url} alt="Joakim Noah wearing the Drop pendant under a bridge" width={1280} height={854} loading="lazy" className="aspect-[4/5] w-full object-cover md:aspect-[4/3]" />
-              <img src={dropBoy.url} alt="A young boy holding his Drop pendant" width={1333} height={2000} loading="lazy" className="w-full object-cover" />
+              <img src={dropBoy.url} alt="A young boy holding his Drop pendant" width={1448} height={1086} loading="lazy" className="aspect-[4/5] w-full object-cover md:aspect-[4/3]" />
             </div>
           </div>
         </section>
