@@ -181,9 +181,9 @@ function Index() {
                 <Link to="/rock-your-drop">Rock Your Drop <ArrowRight /></Link>
               </Button>
             </div>
-            <div className="mt-10 grid grid-cols-2 gap-3 md:gap-6">
+            <div className="mt-10 grid grid-cols-2 items-start gap-3 md:gap-6">
               <img src={dropJoakim.url} alt="Joakim Noah wearing the Drop pendant under a bridge" width={1280} height={854} loading="lazy" className="aspect-[4/5] w-full object-cover md:aspect-[4/3]" />
-              <img src={dropBoy.url} alt="A young boy holding his Drop pendant" width={1333} height={2000} loading="lazy" className="aspect-[4/5] w-full object-cover object-center md:aspect-[4/3]" />
+              <img src={dropBoy.url} alt="A young boy holding his Drop pendant" width={1333} height={2000} loading="lazy" className="w-full object-cover" />
             </div>
           </div>
         </section>
