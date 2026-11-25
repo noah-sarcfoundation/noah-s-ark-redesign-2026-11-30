@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { ChevronDown, Menu, X } from "lucide-react";
+import { ChevronDown, Facebook, Instagram, Linkedin, Menu, X } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 
 import { Button } from "@/components/ui/button";
@@ -15,6 +15,12 @@ import {
 } from "@/components/ui/dialog";
 
 const externalSite = "https://noahsarcfoundation.org";
+
+const socials = [
+  { label: "Instagram", href: "https://www.instagram.com/noahsarcfdn/?hl=en", Icon: Instagram },
+  { label: "Facebook", href: "https://www.facebook.com/profile.php?id=100092605150164", Icon: Facebook },
+  { label: "LinkedIn", href: "https://www.linkedin.com/company/15260957/", Icon: Linkedin },
+];
 
 export function SiteHeader() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -77,6 +83,20 @@ export function SiteFooter() {
           <div>
              <img src={logoLight.url} alt="Noah’s Arc Foundation" className="h-auto w-full max-w-sm object-contain object-left" />
             <p className="mt-2 max-w-[42ch] font-display text-sm uppercase text-paper/70">Healing &amp; Empowerment Through Art &amp; Sports Since 2010.</p>
+            <div className="mt-6 flex items-center gap-3">
+              {socials.map(({ label, href, Icon }) => (
+                <a
+                  key={label}
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${label} — opens in a new tab`}
+                  className="flex size-11 items-center justify-center border border-paper/25 text-paper/70 transition-colors hover:border-gold hover:text-gold"
+                >
+                  <Icon className="size-5" aria-hidden />
+                </a>
+              ))}
+            </div>
           </div>
           <div className="flex flex-wrap gap-x-8 gap-y-3 text-sm text-paper/70">
             <Link to="/mission" className="transition-colors hover:text-gold">Mission</Link>

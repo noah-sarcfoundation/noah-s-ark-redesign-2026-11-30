@@ -15,3 +15,4 @@
 - [x] Replace the Programs banner with the newly supplied OurPrograms photo, without the former One City branding.
 - [x] Add the supplied staff portraits and biographies to Team while retaining the board members; verify desktop and phone.
 - [ ] Add Nortasha’s biography — waiting for the client’s copy.
+- [x] Add Instagram, Facebook, and LinkedIn links to the footer, opening in new tabs; verify desktop and phone.
