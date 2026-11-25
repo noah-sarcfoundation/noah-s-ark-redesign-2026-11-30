@@ -3,10 +3,8 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import team from "@/assets/client-girls-group.webp.asset.json";
 import drills from "@/assets/girls-league-drills.webp.asset.json";
 import defense from "@/assets/girls-league-defense.webp.asset.json";
-import warmup from "@/assets/girls-league-warmup.webp.asset.json";
 import huddle from "@/assets/client-girls-huddle.webp.asset.json";
 import joakim from "@/assets/client-girls-joakim.webp.asset.json";
-import clientDrills from "@/assets/client-girls-drills.webp.asset.json";
 import newWorkshop from "@/assets/updated-girls-workshop.webp.asset.json";
 import newGroup from "@/assets/updated-girls-group.webp.asset.json";
 import { PhotoCarousel } from "@/components/photo-carousel";
@@ -23,12 +21,9 @@ const sections = [
 const photos = [
   { src: newWorkshop.url, alt: "Joakim Noah joining Girls League participants for a classroom activity", width: 1500, height: 2000 },
   { src: newGroup.url, alt: "Girls League participants and mentors gathered together in the gym", width: 2000, height: 1262 },
-  { src: huddle.url, alt: "Girls League players joining hands in a team huddle", width: 2000, height: 1294 },
   { src: joakim.url, alt: "Joakim Noah with Girls League players and coaches in black shirts", width: 2000, height: 1294 },
-  { src: clientDrills.url, alt: "Girls League players practicing floor drills on the Farragut court", width: 1755, height: 1755 },
   { src: team.url, alt: "Girls League players and coaches gathered on the court in blue shirts", width: 1800, height: 1350 },
   { src: drills.url, alt: "Players in blue shirts running a defensive drill across the gym", width: 1800, height: 1350 },
-  { src: warmup.url, alt: "Girls League players warming up together on the basketball court", width: 1755, height: 1755 },
   { src: defense.url, alt: "A player in a blue shirt guarding a teammate during practice", width: 1350, height: 1800 },
 ];
 

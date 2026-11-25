@@ -9,7 +9,6 @@ import { PhotoCarousel } from "@/components/photo-carousel";
 import { ProgramPage, StorySection } from "@/components/program-page";
 
 const photos = [
-  { src: gathering.url, alt: "Ladies of the Arc members holding up their artwork together", width: 1800, height: 1165 },
   { src: embrace.url, alt: "Cecilia Rodhe embracing a Ladies of the Arc participant holding her artwork", width: 2000, height: 1308 },
   { src: creating.url, alt: "Cecilia Rodhe supporting a Ladies of the Arc participant at a canvas", width: 2000, height: 1308 },
   { src: empowering.url, alt: "Women in matching yellow shirts standing in front of an Empowering mural", width: 2000, height: 1308 },
