@@ -3,14 +3,14 @@ import { ArrowUpRight } from "lucide-react";
 
 import girlsAsset from "@/assets/news-girls-league.webp.asset.json";
 import ladiesAsset from "@/assets/news-ladies-art.webp.asset.json";
-import artAsset from "@/assets/news-art-table.webp.asset.json";
+import artAsset from "@/assets/news-lota-canvas.webp.asset.json";
 import newsHero from "@/assets/client-news-hero.webp.asset.json";
 import { PageIntro, PageShell } from "@/components/site-shell";
 
 const newsItems = [
-  { title: "Mothers of gunshot victims find solace in art", type: "Block Club Chicago", image: ladiesAsset.url, alt: "Ladies of the Arc members holding up their artwork", href: "https://blockclubchicago.org/2025/06/03/mothers-of-gunshot-victims-find-solace-in-art-classes-led-by-joakim-noahs-mom/" },
-  { title: "Art and sports workshop brings Chicago youth together", type: "Chicago Defender", image: girlsAsset.url, alt: "Girls League players on the basketball court", href: "https://chicagodefender.com/noahs-arc-foundation-and-mothers-affected-by-gun-violence-host-art-and-sports-workshop-for-chicago-youth/" },
-  { title: "Art helps mothers cope with loved ones lost", type: "WGN", image: artAsset.url, alt: "Participants creating art together around a table", href: "https://wgntv.com/news/features/south-side-foundation-helps-mothers-cope-with-loved-ones-lost-through-art/" },
+  { title: "Mothers of gunshot victims find solace in art", type: "Block Club Chicago", image: ladiesAsset.url, alt: "Ladies of the Arc members holding up their artwork", width: 1800, height: 1165, href: "https://blockclubchicago.org/2025/06/03/mothers-of-gunshot-victims-find-solace-in-art-classes-led-by-joakim-noahs-mom/" },
+  { title: "Art and sports workshop brings Chicago youth together", type: "Chicago Defender", image: girlsAsset.url, alt: "Girls League players on the basketball court", width: 1800, height: 1350, href: "https://chicagodefender.com/noahs-arc-foundation-and-mothers-affected-by-gun-violence-host-art-and-sports-workshop-for-chicago-youth/" },
+  { title: "Art helps mothers cope with loved ones lost", type: "WGN", image: artAsset.url, alt: "Two Ladies of the Arc members embracing while holding up their painted canvas", width: 1800, height: 1350, href: "https://wgntv.com/news/features/south-side-foundation-helps-mothers-cope-with-loved-ones-lost-through-art/" },
 ];
 
 export const Route = createFileRoute("/news")({
@@ -33,7 +33,7 @@ function NewsPage() {
         <div className="mx-auto grid max-w-[1440px] gap-px bg-paper/15 md:grid-cols-3">
           {newsItems.map((item) => (
             <a key={item.title} href={item.href} className="group bg-ink p-5 transition-colors hover:bg-urgent md:p-7">
-              <img src={item.image} alt={item.alt} width={1408} height={912} loading="lazy" className="aspect-[4/3] w-full object-cover grayscale-[20%] transition duration-500 group-hover:grayscale-0" />
+              <img src={item.image} alt={item.alt} width={item.width} height={item.height} loading="lazy" className="aspect-[4/3] w-full object-cover object-center grayscale-[20%] transition duration-500 group-hover:grayscale-0" />
               <p className="mt-5 font-display text-xs uppercase text-gold">{item.type}</p>
               <div className="mt-3 flex items-start justify-between gap-4">
                 <h2 className="font-display text-2xl leading-tight">{item.title}</h2>
