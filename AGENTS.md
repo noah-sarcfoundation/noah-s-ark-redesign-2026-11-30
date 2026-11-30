@@ -13,3 +13,4 @@
 - Store uploaded site photography as optimized WebP CDN asset pointers; keep alternative program photos in the existing galleries so approved options remain visible without duplicating page banners.
 - Use the shared donation URL in src/lib/donation.ts for donation actions so every entry point uses the same hosted form.
 - Render staff and board profiles as separate sections on the Team route so staff additions preserve board visibility; omit biography text when no approved copy is supplied.
+- Contact submissions use Netlify Forms with a matching static detection form in public/netlify-contact.html; post to that static path so SSR cannot intercept submissions, and never simulate delivery in Lovable previews.

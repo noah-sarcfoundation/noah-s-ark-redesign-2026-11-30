@@ -5,6 +5,7 @@ import { Mail, MapPin } from "lucide-react";
 import contactAsset from "@/assets/client-contact-hero.webp.asset.json";
 import { Button } from "@/components/ui/button";
 import { PageShell } from "@/components/site-shell";
+import { contactSchema, submitContact } from "@/lib/contact-form";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({ meta: [
@@ -24,28 +25,48 @@ function ContactPage() {
   const [form, setForm] = useState({ name: "", email: "", topic: TOPICS[0] as string, message: "" });
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [sent, setSent] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [submitError, setSubmitError] = useState("");
 
   const update = (field: string, value: string) => {
     setForm((prev) => ({ ...prev, [field]: value }));
     setErrors((prev) => ({ ...prev, [field]: "" }));
     setSent(false);
+    setSubmitError("");
   };
 
-  const handleSubmit = (event: React.FormEvent) => {
+  const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
+    if (sending) return;
+    const element = event.currentTarget;
+    const parsed = contactSchema.safeParse(form);
     const next: Record<string, string> = {};
-    if (form.name.trim().length < 2) next["name"] = "Please tell us your name.";
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(form.email.trim())) next["email"] = "Please enter a valid email address.";
-    if (form.message.trim().length < 10) next["message"] = "Please write a few words about your message.";
+    if (!parsed.success) {
+      for (const issue of parsed.error.issues) {
+        const field = issue.path[0];
+        if (typeof field === "string") next[field] = issue.message;
+      }
+    }
     setErrors(next);
-    if (Object.keys(next).length > 0) return;
-
-    const subject = encodeURIComponent(`[Website contact] ${form.topic} — ${form.name.trim()}`);
-    const body = encodeURIComponent(
-      `Name: ${form.name.trim()}\nEmail: ${form.email.trim()}\nTopic: ${form.topic}\n\n${form.message.trim()}`,
-    );
-    window.location.href = `mailto:contactus@noahsarcfoundation.org?subject=${subject}&body=${body}`;
-    setSent(true);
+    setSent(false);
+    setSubmitError("");
+    if (!parsed.success) return;
+    const host = window.location.hostname;
+    if (host === "localhost" || host === "127.0.0.1" || host.endsWith(".lovable.app")) {
+      setSubmitError("Message delivery is available after this site is published to Netlify. Please email contactus@noahsarcfoundation.org in the meantime.");
+      return;
+    }
+    setSending(true);
+    try {
+      const honeypot = new FormData(element).get("bot-field");
+      await submitContact(parsed.data, typeof honeypot === "string" ? honeypot : "");
+      setSent(true);
+      setForm({ name: "", email: "", topic: TOPICS[0], message: "" });
+    } catch {
+      setSubmitError("Your message could not be submitted. Please try again or email contactus@noahsarcfoundation.org.");
+    } finally {
+      setSending(false);
+    }
   };
 
   return (
@@ -73,12 +94,15 @@ function ContactPage() {
           <div className="lg:col-span-4">
             <p className="section-label">Send a message</p>
             <h2 className="mt-5 font-display text-[clamp(2.2rem,4vw,3.4rem)] leading-[0.98]">How can we help?</h2>
-            <p className="mt-6 max-w-[42ch] leading-relaxed text-ink/70">Fill out the form and the foundation team will get back to you. Your message opens in your own email app, addressed to us — nothing is sent until you press send there.</p>
+            <p className="mt-6 max-w-[42ch] leading-relaxed text-ink/70">Questions about our work? Send the foundation team a message.</p>
           </div>
-          <form noValidate onSubmit={handleSubmit} className="grid gap-6 lg:col-span-8 lg:grid-cols-2">
+          <form name="contact" method="POST" action="/netlify-contact.html" data-netlify="true" data-netlify-honeypot="bot-field" noValidate onSubmit={handleSubmit} aria-busy={sending} className="grid gap-6 lg:col-span-8 lg:grid-cols-2">
+            <input type="hidden" name="form-name" value="contact" />
+            <div hidden><label>Leave this empty<input name="bot-field" tabIndex={-1} autoComplete="off" /></label></div>
             <Field label="Your name" error={errors["name"]} className="lg:col-span-1">
               <input
                 type="text"
+                name="name"
                 value={form.name}
                 onChange={(e) => update("name", e.target.value)}
                 maxLength={100}
@@ -90,6 +114,7 @@ function ContactPage() {
             <Field label="Email address" error={errors["email"]} className="lg:col-span-1">
               <input
                 type="email"
+                name="email"
                 value={form.email}
                 onChange={(e) => update("email", e.target.value)}
                 maxLength={255}
@@ -100,6 +125,7 @@ function ContactPage() {
             </Field>
             <Field label="Topic" className="lg:col-span-2">
               <select
+                name="topic"
                 value={form.topic}
                 onChange={(e) => update("topic", e.target.value)}
                 className={`${inputClass} appearance-none`}
@@ -109,6 +135,7 @@ function ContactPage() {
             </Field>
             <Field label="Message" error={errors["message"]} className="lg:col-span-2">
               <textarea
+                name="message"
                 value={form.message}
                 onChange={(e) => update("message", e.target.value)}
                 maxLength={1500}
@@ -118,10 +145,11 @@ function ContactPage() {
               />
             </Field>
             <div className="flex flex-wrap items-center gap-5 lg:col-span-2">
-              <Button type="submit" className="h-12 rounded-none bg-urgent px-8 font-display text-paper shadow-none hover:bg-ink">
-                Send message
+              <Button type="submit" disabled={sending} className="h-12 rounded-none bg-urgent px-8 font-display text-paper shadow-none hover:bg-ink">
+                {sending ? "Sending…" : "Send message"}
               </Button>
-              {sent && <p className="font-semibold text-ink" role="status">Your email app should be open with your message ready to send.</p>}
+              {sent && <p className="font-semibold text-ink" role="status">Thank you. Your message has been submitted.</p>}
+              {submitError && <p className="max-w-prose text-urgent" role="alert">{submitError}</p>}
             </div>
           </form>
         </div>

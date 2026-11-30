@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] Connect Contact submissions to Netlify Forms and verify validation, submission, and failure states.
+- [ ] Confirm a submission arrives in Netlify and an email notification arrives — requires the Netlify deployment and notification setup.
+
 - [x] Apply the placement-named November 23 photos to page banners, founder portraits, and program galleries; verify desktop and phone.
 - [x] Place Joakim-Homepage2 beside the homepage founders photo, keeping the opening photo unchanged.
 
