@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "d84ace86-c21a-457c-be34-88b35e11aeaf",
-  "project_id": "bef7750b-c444-4c0c-88d3-2fdee4825798",
-  "url": "/__l5e/assets-v1/d84ace86-c21a-457c-be34-88b35e11aeaf/updated-cecilia-founder.webp",
-  "r2_key": "a/v1/bef7750b-c444-4c0c-88d3-2fdee4825798/d84ace86-c21a-457c-be34-88b35e11aeaf/updated-cecilia-founder.webp",
-  "original_filename": "updated-cecilia-founder.webp",
-  "size": 123822,
   "content_type": "image/webp",
-  "created_at": "2026-11-23T21:59:24Z"
+  "created_at": "2026-11-23T21:59:24Z",
+  "original_filename": "updated-cecilia-founder.webp",
+  "project_id": "bab3b4d1-b8bd-4d3f-b62c-bc0eb9e18cc9",
+  "r2_key": "a/v1/bab3b4d1-b8bd-4d3f-b62c-bc0eb9e18cc9/d84ace86-c21a-457c-be34-88b35e11aeaf/updated-cecilia-founder.webp",
+  "size": 123822,
+  "url": "/__l5e/assets-v1/d84ace86-c21a-457c-be34-88b35e11aeaf/updated-cecilia-founder.webp",
+  "version": 1
 }

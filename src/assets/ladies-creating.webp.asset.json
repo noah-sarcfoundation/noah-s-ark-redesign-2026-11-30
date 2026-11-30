@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "79909199-4afb-48d9-aec5-e6ae6519684e",
-  "project_id": "bef7750b-c444-4c0c-88d3-2fdee4825798",
-  "url": "/__l5e/assets-v1/79909199-4afb-48d9-aec5-e6ae6519684e/ladies-creating.webp",
-  "r2_key": "a/v1/bef7750b-c444-4c0c-88d3-2fdee4825798/79909199-4afb-48d9-aec5-e6ae6519684e/ladies-creating.webp",
-  "original_filename": "ladies-creating.webp",
-  "size": 42948,
   "content_type": "image/webp",
-  "created_at": "2026-11-16T19:51:56Z"
+  "created_at": "2026-11-16T19:51:56Z",
+  "original_filename": "ladies-creating.webp",
+  "project_id": "bab3b4d1-b8bd-4d3f-b62c-bc0eb9e18cc9",
+  "r2_key": "a/v1/bab3b4d1-b8bd-4d3f-b62c-bc0eb9e18cc9/79909199-4afb-48d9-aec5-e6ae6519684e/ladies-creating.webp",
+  "size": 42948,
+  "url": "/__l5e/assets-v1/79909199-4afb-48d9-aec5-e6ae6519684e/ladies-creating.webp",
+  "version": 1
 }

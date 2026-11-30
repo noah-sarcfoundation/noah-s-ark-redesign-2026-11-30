@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "7684fb41-2570-43a8-81a9-77f6f556acab",
-  "project_id": "bef7750b-c444-4c0c-88d3-2fdee4825798",
-  "url": "/__l5e/assets-v1/7684fb41-2570-43a8-81a9-77f6f556acab/expression-cecilia-girls.webp",
-  "r2_key": "a/v1/bef7750b-c444-4c0c-88d3-2fdee4825798/7684fb41-2570-43a8-81a9-77f6f556acab/expression-cecilia-girls.webp",
-  "original_filename": "expression-cecilia-girls.webp",
-  "size": 135786,
   "content_type": "image/webp",
-  "created_at": "2026-11-16T19:51:39Z"
+  "created_at": "2026-11-16T19:51:39Z",
+  "original_filename": "expression-cecilia-girls.webp",
+  "project_id": "bab3b4d1-b8bd-4d3f-b62c-bc0eb9e18cc9",
+  "r2_key": "a/v1/bab3b4d1-b8bd-4d3f-b62c-bc0eb9e18cc9/7684fb41-2570-43a8-81a9-77f6f556acab/expression-cecilia-girls.webp",
+  "size": 135786,
+  "url": "/__l5e/assets-v1/7684fb41-2570-43a8-81a9-77f6f556acab/expression-cecilia-girls.webp",
+  "version": 1
 }

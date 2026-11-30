@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "3a5f80a5-1387-41f5-a63e-f8f131db9c56",
-  "project_id": "bef7750b-c444-4c0c-88d3-2fdee4825798",
-  "url": "/__l5e/assets-v1/3a5f80a5-1387-41f5-a63e-f8f131db9c56/ladies-embrace.webp",
-  "r2_key": "a/v1/bef7750b-c444-4c0c-88d3-2fdee4825798/3a5f80a5-1387-41f5-a63e-f8f131db9c56/ladies-embrace.webp",
-  "original_filename": "ladies-embrace.webp",
-  "size": 92362,
   "content_type": "image/webp",
-  "created_at": "2026-11-16T19:51:57Z"
+  "created_at": "2026-11-16T19:51:57Z",
+  "original_filename": "ladies-embrace.webp",
+  "project_id": "bab3b4d1-b8bd-4d3f-b62c-bc0eb9e18cc9",
+  "r2_key": "a/v1/bab3b4d1-b8bd-4d3f-b62c-bc0eb9e18cc9/3a5f80a5-1387-41f5-a63e-f8f131db9c56/ladies-embrace.webp",
+  "size": 92362,
+  "url": "/__l5e/assets-v1/3a5f80a5-1387-41f5-a63e-f8f131db9c56/ladies-embrace.webp",
+  "version": 1
 }

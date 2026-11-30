@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "c22e71b2-4493-4bc1-b8c7-45c141ff6f89",
-  "project_id": "bef7750b-c444-4c0c-88d3-2fdee4825798",
-  "url": "/__l5e/assets-v1/c22e71b2-4493-4bc1-b8c7-45c141ff6f89/expression-studio.webp",
-  "r2_key": "a/v1/bef7750b-c444-4c0c-88d3-2fdee4825798/c22e71b2-4493-4bc1-b8c7-45c141ff6f89/expression-studio.webp",
-  "original_filename": "expression-studio.webp",
-  "size": 66592,
   "content_type": "image/webp",
-  "created_at": "2026-11-16T19:51:48Z"
+  "created_at": "2026-11-16T19:51:48Z",
+  "original_filename": "expression-studio.webp",
+  "project_id": "bab3b4d1-b8bd-4d3f-b62c-bc0eb9e18cc9",
+  "r2_key": "a/v1/bab3b4d1-b8bd-4d3f-b62c-bc0eb9e18cc9/c22e71b2-4493-4bc1-b8c7-45c141ff6f89/expression-studio.webp",
+  "size": 66592,
+  "url": "/__l5e/assets-v1/c22e71b2-4493-4bc1-b8c7-45c141ff6f89/expression-studio.webp",
+  "version": 1
 }

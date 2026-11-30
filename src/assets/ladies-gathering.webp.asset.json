@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "809ef04b-b90b-4039-9d66-4f098316594f",
-  "project_id": "bef7750b-c444-4c0c-88d3-2fdee4825798",
-  "url": "/__l5e/assets-v1/809ef04b-b90b-4039-9d66-4f098316594f/ladies-gathering.webp",
-  "r2_key": "a/v1/bef7750b-c444-4c0c-88d3-2fdee4825798/809ef04b-b90b-4039-9d66-4f098316594f/ladies-gathering.webp",
-  "original_filename": "ladies-gathering.webp",
-  "size": 223774,
   "content_type": "image/webp",
-  "created_at": "2026-11-16T19:51:59Z"
+  "created_at": "2026-11-16T19:51:59Z",
+  "original_filename": "ladies-gathering.webp",
+  "project_id": "bab3b4d1-b8bd-4d3f-b62c-bc0eb9e18cc9",
+  "r2_key": "a/v1/bab3b4d1-b8bd-4d3f-b62c-bc0eb9e18cc9/809ef04b-b90b-4039-9d66-4f098316594f/ladies-gathering.webp",
+  "size": 223774,
+  "url": "/__l5e/assets-v1/809ef04b-b90b-4039-9d66-4f098316594f/ladies-gathering.webp",
+  "version": 1
 }
