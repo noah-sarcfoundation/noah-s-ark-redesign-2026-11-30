@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 
-import missionAsset from "@/assets/updated-mission-hero.webp.asset.json";
+import missionAsset from "@/assets/mission-values-hero.webp.asset.json";
 import { PageShell } from "@/components/site-shell";
 
 const values = [
@@ -29,7 +29,7 @@ function MissionPage() {
   return (
     <PageShell>
       <section className="relative isolate flex min-h-[520px] items-end overflow-hidden bg-ink text-paper lg:min-h-[640px]">
-        <img src={missionAsset.url} alt="Young participants and mentors gathered together at an expressive arts workshop" width={2000} height={1308} className="absolute inset-0 -z-10 h-full w-full object-cover" />
+        <img src={missionAsset.url} alt="Children and two mentors in yellow shirts smiling and making peace signs in an art classroom" width={1920} height={1242} className="absolute inset-0 -z-10 h-full w-full object-cover" />
         <div className="absolute inset-0 -z-10 bg-gradient-to-t from-ink via-ink/55 to-ink/10" />
         <div className="mx-auto w-full max-w-[1440px] px-5 py-14 lg:px-10 lg:py-20">
           <p className="font-display text-sm uppercase text-gold md:text-lg">Art - Sports - Healing - Empowerment</p>
